@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: grade6-study
+    runtime: node
+    buildCommand: "true"
+    startCommand: node server.js
+    envVars:
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: AI_API_KEY
+        sync: false
