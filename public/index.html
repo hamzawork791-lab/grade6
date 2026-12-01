@@ -1,0 +1,38 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مذاكرة الصف السادس الابتدائي</title>
+<style>body{font-family:system-ui,Tahoma,sans-serif;margin:0;background:#f4f6fb;color:#222}header{background:#2b59c3;color:#fff;padding:14px 16px}h1{margin:0;font-size:20px}main{max-width:760px;margin:auto;padding:12px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}button{font:inherit;border:0;border-radius:8px;padding:8px 12px;background:#dfe6fa;cursor:pointer}button.on,button.pri{background:#2b59c3;color:#fff}
+.card{background:#fff;border-radius:10px;padding:12px;margin:8px 0;box-shadow:0 1px 3px #0002}.opt{display:block;width:100%;text-align:right;margin:4px 0}.ok{background:#bfe8c8}.bad{background:#f3b9b9}
+input,select{font:inherit;padding:8px;border-radius:8px;border:1px solid #bbb}small{color:#666}.ltr{direction:ltr;text-align:left}select#u{max-width:100%;margin-bottom:8px}#chat .m{margin:6px 0;white-space:pre-wrap}</style></head><body>
+<header><h1>📚 مذاكرة الصف السادس الابتدائي</h1><small style="color:#dde">الترم الأول - المحتوى مبني على كتب الوزارة، راجع المذكرات مع الكتاب</small></header><main>
+<nav id="subs"></nav><nav><button data-t="notes" class="on">مذكرات</button><button data-t="exam">نموذج امتحان</button><button data-t="bot">اسأل البوت</button><button data-t="remind">تنبيهات المذاكرة</button></nav><div id="v"></div></main>
+<script>
+let C,sub,tab='notes',unit='';const $=s=>document.querySelector(s),v=$('#v');
+fetch('/api/content').then(r=>r.json()).then(c=>{C=c;sub=c.subjects[0].id;const [hs,ht]=location.hash.slice(1).split('/');if(C.subjects.some(s=>s.id===hs))sub=hs;if(['notes','exam','bot','remind'].includes(ht))tab=ht;draw()});
+function units(S,list){const us=[...new Set(list.map(x=>x.unit).filter(Boolean))];if(unit&&!us.includes(unit))unit='';return us.length?`<select id="u"><option value="">كل الوحدات</option>${us.map(u=>`<option ${u===unit?'selected':''}>${esc(u)}</option>`).join('')}</select>`:''}
+const D=S=>S.dir==='ltr'?' ltr':'';
+function draw(){$('#subs').innerHTML=C.subjects.map(s=>`<button class="${s.id===sub?'pri':''}" data-s="${s.id}">${s.name}</button>`).join('');
+ document.querySelectorAll('[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
+ const S=C.subjects.find(s=>s.id===sub);({notes,exam,bot,remind})[tab](S)}
+$('#subs').onclick=e=>{if(e.target.dataset.s){sub=e.target.dataset.s;unit='';draw()}};
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;draw()});
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function notes(S){const L=S.notes.filter(n=>!unit||n.unit===unit);let last,o='';for(const n of L){if(n.unit!==last){last=n.unit;o+=`<h3>${esc(n.unit||'')}</h3>`}o+=`<div class="card${D(S)}"><b>${esc(n.title)}</b><p style="white-space:pre-wrap">${esc(n.body)}</p>${n.source?`<small>${esc(n.source)}</small>`:''}</div>`}
+ v.innerHTML=units(S,S.notes)+o;$('#u').onchange=e=>{unit=e.target.value;notes(S)}}
+function exam(S){const pool=S.questions.filter(q=>!unit||q.unit===unit);const qs=[...pool].sort(()=>Math.random()-.5).slice(0,10);let score=0,done=0;
+ v.innerHTML=(units(S,S.questions)||'')+'<button class="pri" id="nx">نموذج جديد</button>'+qs.map((q,i)=>`<div class="card${D(S)}"><b>${i+1}. ${esc(q.q)}</b>${q.draft?' <small>(سؤال مولّد، راجعه)</small>':''}${q.options.map((o,j)=>`<button class="opt" data-i="${i}" data-j="${j}">${esc(o)}</button>`).join('')}<small id="w${i}"></small></div>`).join('')+'<div class="card" id="sc"></div>';
+ $('#u').onchange=e=>{unit=e.target.value;exam(S)};$('#nx').onclick=()=>exam(S);
+ v.onclick=e=>{const b=e.target.closest('.opt');if(!b||b.parentNode.dataset.d)return;const i=+b.dataset.i,j=+b.dataset.j,q=qs[i];b.parentNode.dataset.d=1;done++;
+  if(j===q.answer){score++;b.classList.add('ok')}else{b.classList.add('bad');b.parentNode.querySelectorAll('.opt')[q.answer].classList.add('ok')}
+  $('#w'+i).textContent=q.why;$('#sc').textContent=`النتيجة: ${score} من ${done} (من ${qs.length})`}}
+function bot(S){v.innerHTML=`<div class="card"><div id="chat"></div><input id="q" placeholder="اسأل في ${S.name}" style="width:70%"> <button class="pri" id="go">اسأل</button></div>`;
+ const add=(t)=>{$('#chat').insertAdjacentHTML('beforeend',`<div class="m">${esc(t)}</div>`)};
+ $('#go').onclick=async()=>{const q=$('#q').value.trim();if(!q)return;add('🧒 '+q);$('#q').value='';
+  try{const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q,subject:sub})});const j=await r.json();add('🤖 '+j.answer)}catch{add('🤖 حصلت مشكلة في الاتصال')}}}
+function remind(){const saved=JSON.parse(localStorage.rem||'[]');
+ v.innerHTML=`<div class="card"><p>اختار وقت المذاكرة وهيجيلك تنبيه على المتصفح كل يوم. التنبيه بيشتغل والصفحة مفتوحة أو متثبتة في المتصفح.</p><input type="time" id="t"> <select id="m">${C.subjects.map(s=>`<option>${s.name}</option>`).join('')}</select> <button class="pri" id="a">إضافة</button><div id="l"></div></div>`;
+ const show=()=>{$('#l').innerHTML=(JSON.parse(localStorage.rem||'[]')).map((r,i)=>`<p>${r.t} - ${esc(r.m)} <button data-d="${i}">حذف</button></p>`).join('')};show();
+ $('#a').onclick=async()=>{if(!$('#t').value)return;if('Notification'in window)await Notification.requestPermission();const l=JSON.parse(localStorage.rem||'[]');l.push({t:$('#t').value,m:$('#m').value});localStorage.rem=JSON.stringify(l);show()};
+ $('#l').onclick=e=>{if(e.target.dataset.d){const l=JSON.parse(localStorage.rem||'[]');l.splice(+e.target.dataset.d,1);localStorage.rem=JSON.stringify(l);show()}}}
+let last='';setInterval(()=>{const n=new Date(),hm=n.toTimeString().slice(0,5);if(hm===last)return;last=hm;
+ (JSON.parse(localStorage.rem||'[]')).filter(r=>r.t===hm).forEach(r=>{if(Notification.permission==='granted')new Notification('وقت المذاكرة 📚',{body:'مادة '+r.m})})},15000);
+</script></body></html>
