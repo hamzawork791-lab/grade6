@@ -4,15 +4,15 @@ nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}button{font:inherit;b
 .card{background:#fff;border-radius:10px;padding:12px;margin:8px 0;box-shadow:0 1px 3px #0002}.opt{display:block;width:100%;text-align:right;margin:4px 0}.ok{background:#bfe8c8}.bad{background:#f3b9b9}
 input,select{font:inherit;padding:8px;border-radius:8px;border:1px solid #bbb}small{color:#666}.ltr{direction:ltr;text-align:left}select#u{max-width:100%;margin-bottom:8px}#chat .m{margin:6px 0;white-space:pre-wrap}</style></head><body>
 <header><h1>📚 مذاكرة الصف السادس الابتدائي</h1><small style="color:#dde">الترم الأول - المحتوى مبني على كتب الوزارة، راجع المذكرات مع الكتاب</small></header><main>
-<nav id="subs"></nav><nav><button data-t="notes" class="on">مذكرات</button><button data-t="exam">نموذج امتحان</button><button data-t="bot">اسأل البوت</button><button data-t="remind">تنبيهات المذاكرة</button></nav><div id="v"></div></main>
+<nav id="subs"></nav><nav><button data-t="notes" class="on">مذكرات</button><button data-t="exam">نموذج امتحان</button><button data-t="bot">اسأل البوت</button><button data-t="remind">تنبيهات المذاكرة</button><button data-t="scores">نتايجي</button></nav><div id="v"></div></main>
 <script>
 let C,sub,tab='notes',unit='';const $=s=>document.querySelector(s),v=$('#v');
-fetch('/api/content').then(r=>r.json()).then(c=>{C=c;sub=c.subjects[0].id;const [hs,ht]=location.hash.slice(1).split('/');if(C.subjects.some(s=>s.id===hs))sub=hs;if(['notes','exam','bot','remind'].includes(ht))tab=ht;draw()});
+fetch('/api/content').then(r=>r.json()).then(c=>{C=c;sub=c.subjects[0].id;const [hs,ht]=location.hash.slice(1).split('/');if(C.subjects.some(s=>s.id===hs))sub=hs;if(['notes','exam','bot','remind','scores'].includes(ht))tab=ht;draw()});
 function units(S,list){const us=[...new Set(list.map(x=>x.unit).filter(Boolean))];if(unit&&!us.includes(unit))unit='';return us.length?`<select id="u"><option value="">كل الوحدات</option>${us.map(u=>`<option ${u===unit?'selected':''}>${esc(u)}</option>`).join('')}</select>`:''}
 const D=S=>S.dir==='ltr'?' ltr':'';
 function draw(){$('#subs').innerHTML=C.subjects.map(s=>`<button class="${s.id===sub?'pri':''}" data-s="${s.id}">${s.name}</button>`).join('');
  document.querySelectorAll('[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
- const S=C.subjects.find(s=>s.id===sub);({notes,exam,bot,remind})[tab](S)}
+ const S=C.subjects.find(s=>s.id===sub);({notes,exam,bot,remind,scores})[tab](S)}
 $('#subs').onclick=e=>{if(e.target.dataset.s){sub=e.target.dataset.s;unit='';draw()}};
 document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;draw()});
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -21,9 +21,19 @@ function notes(S){const L=S.notes.filter(n=>!unit||n.unit===unit);let last,o='';
 function exam(S){const pool=S.questions.filter(q=>!unit||q.unit===unit);const qs=[...pool].sort(()=>Math.random()-.5).slice(0,10);let score=0,done=0;
  v.innerHTML=(units(S,S.questions)||'')+'<button class="pri" id="nx">نموذج جديد</button>'+qs.map((q,i)=>`<div class="card${D(S)}"><b>${i+1}. ${esc(q.q)}</b>${q.draft?' <small>(سؤال مولّد، راجعه)</small>':''}${q.options.map((o,j)=>`<button class="opt" data-i="${i}" data-j="${j}">${esc(o)}</button>`).join('')}<small id="w${i}"></small></div>`).join('')+'<div class="card" id="sc"></div>';
  $('#u').onchange=e=>{unit=e.target.value;exam(S)};$('#nx').onclick=()=>exam(S);
- v.onclick=e=>{const b=e.target.closest('.opt');if(!b||b.parentNode.dataset.d)return;const i=+b.dataset.i,j=+b.dataset.j,q=qs[i];b.parentNode.dataset.d=1;done++;
+                 v.onclick=e=>{const b=e.target.closest('.opt');if(!b||b.parentNode.dataset.d)return;const i=+b.dataset.i,j=+b.dataset.j,q=qs[i];b.parentNode.dataset.d=1;done++;
   if(j===q.answer){score++;b.classList.add('ok')}else{b.classList.add('bad');b.parentNode.querySelectorAll('.opt')[q.answer].classList.add('ok')}
-  $('#w'+i).textContent=q.why;$('#sc').textContent=`النتيجة: ${score} من ${done} (من ${qs.length})`}}
+  $('#w'+i).textContent=q.why;$('#sc').textContent=`النتيجة: ${score} من ${done} (من ${qs.length})`;if(done===qs.length)sendScore(S.id,score,qs.length)}}
+function sendScore(subject,score,total){let n=localStorage.nick;if(!n){n=(prompt('اكتب اسمك الأول أو اسم مستعار لتسجيل نتيجتك (مش لازم اسمك الحقيقي)')||'').trim().slice(0,20);if(!n)return;localStorage.nick=n}
+ fetch('/api/score',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nick:n,subject,score,total})}).catch(()=>{})}
+const SN=id=>(C.subjects.find(s=>s.id===id)||{}).name||id;
+async function scores(){v.innerHTML='<div class="card">جاري التحميل...</div>';const n=localStorage.nick||'';
+ try{const j=await(await fetch('/api/scores?nick='+encodeURIComponent(n))).json();
+  if(!j.enabled){v.innerHTML='<div class="card">حفظ النتائج مش متاح حاليا.</div>';return}
+  v.innerHTML=`<div class="card"><b>اسمك: ${esc(n||'لسه ماسجلتش')}</b> ${n?'<button id="rn">تغيير الاسم</button>':''}</div>`+
+  `<div class="card"><b>آخر نتايجك</b>${j.mine.length?j.mine.map(x=>`<p>${esc(SN(x.subject))}: ${x.score} من ${x.total}</p>`).join(''):'<p><small>حل نموذج امتحان لحد آخره وهتتسجل نتيجتك.</small></p>'}</div>`+
+  `<div class="card"><b>أعلى 10</b>${j.top.length?j.top.map((x,i)=>`<p>${i+1}. ${esc(x.nick)} - ${x.score} إجابة صح من ${x.total}</p>`).join(''):'<p><small>لسه مفيش نتايج.</small></p>'}</div>`;
+  const b=$('#rn');if(b)b.onclick=()=>{localStorage.removeItem('nick');scores()}}catch{v.innerHTML='<div class="card">حصلت مشكلة في التحميل.</div>'}}
 function bot(S){v.innerHTML=`<div class="card"><div id="chat"></div><input id="q" placeholder="اسأل في ${S.name}" style="width:70%"> <button class="pri" id="go">اسأل</button></div>`;
  const add=(t)=>{$('#chat').insertAdjacentHTML('beforeend',`<div class="m">${esc(t)}</div>`)};
  $('#go').onclick=async()=>{const q=$('#q').value.trim();if(!q)return;add('🧒 '+q);$('#q').value='';
