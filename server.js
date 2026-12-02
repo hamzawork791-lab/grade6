@@ -3,8 +3,44 @@ const http=require('http'),fs=require('fs'),path=require('path');
 const PORT=process.env.PORT||3000, ADMIN=process.env.ADMIN_TOKEN||'';
 const KEY=process.env.AI_API_KEY||'', BASE=process.env.AI_BASE_URL||'https://api.openai.com/v1', MODEL=process.env.AI_MODEL||'gpt-4o-mini';
 const DATA=path.join(__dirname,'data','content.json');
-const load=()=>JSON.parse(fs.readFileSync(DATA,'utf8'));
-const save=c=>{c.updated=new Date().toISOString().slice(0,10);fs.writeFileSync(DATA,JSON.stringify(c,null,1))};
+// Supabase (optional): if SUPABASE_URL + SUPABASE_SERVICE_KEY are set, content and scores live in the database; otherwise the local file is used.
+const SB=(process.env.SUPABASE_URL||'').replace(/\/+$/,''), SBK=process.env.SUPABASE_SERVICE_KEY||'', USE_SB=!!(SB&&SBK);
+const sbh=(extra={})=>({apikey:SBK,...(SBK.startsWith('eyJ')?{Authorization:'Bearer '+SBK}:{}),'Content-Type':'application/json',...extra});
+let CACHE=null;
+const load=()=>CACHE||(CACHE=JSON.parse(fs.readFileSync(DATA,'utf8')));
+async function sbSave(c){
+  const r=await fetch(SB+'/rest/v1/site_content',{method:'POST',headers:sbh({Prefer:'resolution=merge-duplicates,return=minimal'}),body:JSON.stringify({id:'main',data:c,updated_at:new Date().toISOString()})});
+  if(!r.ok)throw new Error('supabase save '+r.status+' '+(await r.text()).slice(0,200));
+}
+async function sbInit(){
+  if(!USE_SB){console.log('storage: local file');return}
+  try{
+    const r=await fetch(SB+'/rest/v1/site_content?id=eq.main&select=data',{headers:sbh()});
+    if(!r.ok)throw new Error('read '+r.status+' '+(await r.text()).slice(0,200));
+    const rows=await r.json();
+    if(rows.length&&process.env.RESEED!=='1'){CACHE=rows[0].data;console.log('storage: supabase (loaded)')}
+    else{await sbSave(load());console.log('storage: supabase (seeded from file)')}
+  }catch(e){console.error('supabase init failed, using local file:',e.message)}
+}
+const save=async c=>{c.updated=new Date().toISOString().slice(0,10);CACHE=c;try{fs.writeFileSync(DATA,JSON.stringify(c,null,1))}catch{}if(USE_SB)await sbSave(c)};
+const cleanNick=t=>String(t||'').replace(/[<>&"'\\]/g,'').trim().slice(0,20);
+async function addScore(b){
+  const nick=cleanNick(b.nick),subject=String(b.subject||'').slice(0,30),score=+b.score,total=+b.total;
+  if(!nick||!subject||!Number.isInteger(score)||!Number.isInteger(total)||total<1||total>50||score<0||score>total)return {ok:false,reason:'bad'};
+  if(!USE_SB)return {ok:false,reason:'no-db'};
+  const r=await fetch(SB+'/rest/v1/scores',{method:'POST',headers:sbh({Prefer:'return=minimal'}),body:JSON.stringify({nick,subject,score,total})});
+  return {ok:r.ok};
+}
+async function getScores(nick){
+  if(!USE_SB)return {enabled:false,top:[],mine:[]};
+  const r=await fetch(SB+'/rest/v1/scores?select=nick,subject,score,total,created_at&order=created_at.desc&limit=1000',{headers:sbh()});
+  if(!r.ok)return {enabled:true,top:[],mine:[]};
+  const rows=await r.json(),agg={};
+  for(const x of rows){const a=agg[x.nick]||(agg[x.nick]={nick:x.nick,score:0,total:0,tests:0});a.score+=x.score;a.total+=x.total;a.tests++}
+  const top=Object.values(agg).filter(a=>a.tests>=1).sort((a,b)=>b.score-a.score).slice(0,10);
+  const n=cleanNick(nick);
+  return {enabled:true,top,mine:n?rows.filter(x=>x.nick===n).slice(0,10):[]};
+}
 const send=(res,code,obj,type='application/json; charset=utf-8')=>{res.writeHead(code,{'Content-Type':type});res.end(type.startsWith('application/json')?JSON.stringify(obj):obj)};
 const body=req=>new Promise(r=>{let d='';req.on('data',c=>{d+=c;if(d.length>1e5)req.destroy()});req.on('end',()=>{try{r(JSON.parse(d||'{}'))}catch{r({})}})});
 async function ai(messages){
@@ -47,21 +83,24 @@ async function generate(){
       for(const x of arr)if(x.q&&Array.isArray(x.options)&&x.options.length===4&&Number.isInteger(x.answer)&&x.answer>=0&&x.answer<4&&!s.questions.some(y=>y.q===x.q)){s.questions.push({unit,q:x.q,options:x.options,answer:x.answer,why:x.why||'',draft:true});added++}
     }catch(e){console.error('gen',s.id,e.message)}
   }
-  save(c);return {added};
+  await save(c);return {added};
 }
 if(KEY&&process.env.AUTO_UPDATE!=='off')setInterval(()=>generate().then(r=>console.log('auto-update',r)),24*3600e3);
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png'};
-http.createServer(async(req,res)=>{
+const handler=async(req,res)=>{
   try{
     const u=new URL(req.url,'http://x');
     if(u.pathname==='/api/content')return send(res,200,load());
     if(u.pathname==='/api/ask'&&req.method==='POST'){const b=await body(req);if(!b.q)return send(res,400,{error:'q'});return send(res,200,await ask(String(b.q).slice(0,500),b.subject))}
+    if(u.pathname==='/api/score'&&req.method==='POST')return send(res,200,await addScore(await body(req)));
+    if(u.pathname==='/api/scores')return send(res,200,await getScores(u.searchParams.get('nick')));
     if(u.pathname==='/api/admin/generate'&&req.method==='POST'){if(!ADMIN||req.headers['x-admin-token']!==ADMIN)return send(res,401,{error:'unauthorized'});return send(res,200,await generate())}
     if(u.pathname==='/api/admin/add'&&req.method==='POST'){if(!ADMIN||req.headers['x-admin-token']!==ADMIN)return send(res,401,{error:'unauthorized'});
       const b=await body(req),c=load(),s=c.subjects.find(x=>x.id===b.subject);if(!s)return send(res,400,{error:'subject'});
-      if(b.note)s.notes.push(b.note);if(b.question)s.questions.push(b.question);save(c);return send(res,200,{ok:true})}
+      if(b.note)s.notes.push(b.note);if(b.question)s.questions.push(b.question);await save(c);return send(res,200,{ok:true})}
     let f=path.join(__dirname,'public',u.pathname==='/'?'index.html':u.pathname);
     if(!f.startsWith(path.join(__dirname,'public'))||!fs.existsSync(f))return send(res,404,'not found','text/plain');
     send(res,200,fs.readFileSync(f),mime[path.extname(f)]||'application/octet-stream');
   }catch(e){console.error(e);send(res,500,{error:'server'})}
-}).listen(PORT,()=>console.log('up on '+PORT));
+};
+sbInit().then(()=>http.createServer(handler).listen(PORT,()=>console.log('up on '+PORT)));
