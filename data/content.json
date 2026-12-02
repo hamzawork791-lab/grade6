@@ -883,6 +883,1137 @@
      ],
      "answer": 0,
      "why": "تخيل جرائم التزوير والسجن فقرر ألا يشارك."
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الجملة الاسمية هي الجملة التي تبدأ بـ:",
+     "options": [
+      "فعل",
+      "اسم",
+      "حرف جر",
+      "فعل ماضٍ فقط"
+     ],
+     "answer": 1,
+     "why": "تبدأ الجملة الاسمية باسم مثل: العلمُ مفتاحُ النجاح.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الجملة الفعلية هي الجملة التي تبدأ بـ:",
+     "options": [
+      "اسم",
+      "فعل",
+      "ضمير فقط",
+      "حرف نداء"
+     ],
+     "answer": 1,
+     "why": "مثل: يبني الطيور أعشاشها.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "نوع الجملة: «العلم مفتاح النجاح»:",
+     "options": [
+      "اسمية",
+      "فعلية",
+      "شبه جملة",
+      "لا شيء مما سبق"
+     ],
+     "answer": 0,
+     "why": "بدأت بالاسم (العلم) فهي اسمية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "نوع الجملة: «تبني الطيور أعشاشها فوق الأشجار»:",
+     "options": [
+      "اسمية",
+      "شبه جملة",
+      "استفهامية",
+      "فعلية"
+     ],
+     "answer": 3,
+     "why": "بدأت بالفعل (تبني).",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "نوع الجملة: «الصيف حار»:",
+     "options": [
+      "فعلية",
+      "اسمية",
+      "جملة شرطية",
+      "نداء"
+     ],
+     "answer": 1,
+     "why": "المبتدأ: الصيف والخبر: حار.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الاسم النكرة هو اسم يدل على:",
+     "options": [
+      "شيء غير محدد",
+      "شيء محدد",
+      "شخص معين فقط",
+      "مكان فقط"
+     ],
+     "answer": 0,
+     "why": "مثل: قلمٌ، كتابٌ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "أي الكلمات التالية اسم معرفة؟",
+     "options": [
+      "كتابٌ",
+      "الكتاب",
+      "شجرةٌ",
+      "سيارةً"
+     ],
+     "answer": 1,
+     "why": "معرّف بـ (أل).",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "من أنواع المعرفة: الضمير، والعلم، واسم الإشارة، والاسم الموصول، و:",
+     "options": [
+      "المعرّف بأل والمضاف لمعرفة",
+      "الفعل",
+      "الحرف",
+      "اسم الفاعل"
+     ],
+     "answer": 0,
+     "why": "هذه أنواع المعارف.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الكلمة (هو) نوعها من المعارف:",
+     "options": [
+      "علم",
+      "اسم إشارة",
+      "اسم موصول",
+      "ضمير"
+     ],
+     "answer": 3,
+     "why": "هو: ضمير منفصل للغائب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الكلمة (مصر) نوعها من المعارف:",
+     "options": [
+      "ضمير",
+      "علم",
+      "اسم إشارة",
+      "اسم موصول"
+     ],
+     "answer": 1,
+     "why": "اسم لمكان معين.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الكلمة (هذه) نوعها من المعارف:",
+     "options": [
+      "ضمير",
+      "علم",
+      "اسم موصول",
+      "اسم إشارة"
+     ],
+     "answer": 3,
+     "why": "هذا وهذه وهؤلاء أسماء إشارة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الكلمة (الذي) نوعها من المعارف:",
+     "options": [
+      "ضمير",
+      "علم",
+      "اسم موصول",
+      "اسم إشارة"
+     ],
+     "answer": 2,
+     "why": "الذي والتي والذين أسماء موصولة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الكلمة (نحن) نوعها من المعارف:",
+     "options": [
+      "علم",
+      "اسم إشارة",
+      "ضمير",
+      "اسم موصول"
+     ],
+     "answer": 2,
+     "why": "نحن ضمير منفصل للمتكلمين.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الكلمة (علي) نوعها من المعارف:",
+     "options": [
+      "ضمير",
+      "علم",
+      "اسم إشارة",
+      "اسم موصول"
+     ],
+     "answer": 1,
+     "why": "اسم شخص معين.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الكلمة (الطالبة) نوعها من المعارف:",
+     "options": [
+      "ضمير",
+      "علم",
+      "اسم موصول",
+      "معرّف بأل"
+     ],
+     "answer": 3,
+     "why": "دخلت عليها (أل).",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الكلمة (كتاب الطالب) من المعارف لأنها:",
+     "options": [
+      "علم",
+      "مضاف لمعرفة",
+      "ضمير",
+      "اسم إشارة"
+     ],
+     "answer": 1,
+     "why": "كتاب مضاف إلى (الطالب) وهو معرفة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "من الأسماء الخمسة:",
+     "options": [
+      "كتاب",
+      "أبو",
+      "قلم",
+      "معلم"
+     ],
+     "answer": 1,
+     "why": "الأسماء الخمسة: أبو، أخو، حمو، فو، ذو.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الأسماء الخمسة ترفع بـ:",
+     "options": [
+      "الألف",
+      "الياء",
+      "الواو",
+      "الضمة"
+     ],
+     "answer": 2,
+     "why": "مثال: يساعدني أبوك.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الأسماء الخمسة تنصب بـ:",
+     "options": [
+      "الواو",
+      "الياء",
+      "الألف",
+      "الكسرة"
+     ],
+     "answer": 2,
+     "why": "مثال: أكرمتُ أباك.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الأسماء الخمسة تجر بـ:",
+     "options": [
+      "الواو",
+      "الألف",
+      "الفتحة",
+      "الياء"
+     ],
+     "answer": 3,
+     "why": "مثال: سلّمتُ على أبيك.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "علامة إعراب (أخوك) في: «جاء أخوك»:",
+     "options": [
+      "الألف",
+      "الياء",
+      "الضمة",
+      "الواو"
+     ],
+     "answer": 3,
+     "why": "فاعل مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "علامة إعراب (أباك) في: «أحترم أباك»:",
+     "options": [
+      "الواو",
+      "الألف",
+      "الياء",
+      "الفتحة"
+     ],
+     "answer": 1,
+     "why": "مفعول به منصوب بالألف.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "في «تمسك بذي الخلق»، (ذي) اسم مجرور وعلامة جره:",
+     "options": [
+      "الواو",
+      "الألف",
+      "الياء",
+      "الكسرة"
+     ],
+     "answer": 2,
+     "why": "ذي من الأسماء الخمسة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "شرط إعراب الأسماء الخمسة بالحروف أن تكون:",
+     "options": [
+      "مفردة ومضافة لغير ياء المتكلم",
+      "مثناة",
+      "مجموعة",
+      "مضافة لياء المتكلم"
+     ],
+     "answer": 0,
+     "why": "إن ثُنّيت أو جُمعت أو أُضيفت لياء المتكلم أُعربت بالحركات.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "(ذو) من الأسماء الخمسة بمعنى:",
+     "options": [
+      "مكان",
+      "زمن",
+      "فعل",
+      "صاحب"
+     ],
+     "answer": 3,
+     "why": "مثل: ذو علم أي صاحب علم.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الخبر في «الطالب مجتهد» نوعه:",
+     "options": [
+      "جملة فعلية",
+      "جملة اسمية",
+      "شبه جملة",
+      "مفرد"
+     ],
+     "answer": 3,
+     "why": "مجتهد كلمة واحدة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الخبر في «المعلم يشرح الدرس» نوعه:",
+     "options": [
+      "جملة فعلية",
+      "مفرد",
+      "جملة اسمية",
+      "شبه جملة"
+     ],
+     "answer": 0,
+     "why": "يشرح الدرس: فعل وفاعل ومفعول.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الخبر في «المدرسة بابها مفتوح» نوعه:",
+     "options": [
+      "مفرد",
+      "جملة فعلية",
+      "جملة اسمية",
+      "شبه جملة"
+     ],
+     "answer": 2,
+     "why": "بابها مفتوح: مبتدأ وخبر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الخبر في «الأطفال في الحديقة» نوعه:",
+     "options": [
+      "مفرد",
+      "جملة اسمية",
+      "شبه جملة (جار ومجرور)",
+      "جملة فعلية"
+     ],
+     "answer": 2,
+     "why": "في الحديقة جار ومجرور.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الخبر في «المدير عند الباب» نوعه:",
+     "options": [
+      "مفرد",
+      "شبه جملة (ظرف)",
+      "جملة اسمية",
+      "جملة فعلية"
+     ],
+     "answer": 1,
+     "why": "عند: ظرف مكان.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "شبه الجملة يتكون من:",
+     "options": [
+      "فعل وفاعل",
+      "جار ومجرور أو ظرف",
+      "مبتدأ وخبر",
+      "اسم فقط"
+     ],
+     "answer": 1,
+     "why": "مثل: في البيت، فوق الشجرة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "المبتدأ والخبر في الجملة الاسمية البسيطة يكونان:",
+     "options": [
+      "منصوبين",
+      "مجرورين",
+      "مجزومين",
+      "مرفوعين"
+     ],
+     "answer": 3,
+     "why": "المبتدأ والخبر مرفوعان.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "من أخوات كان:",
+     "options": [
+      "إنّ",
+      "ليت",
+      "لعلّ",
+      "أصبح"
+     ],
+     "answer": 3,
+     "why": "كان وأخواتها: أصبح، أمسى، أضحى، ظلّ، بات، صار، ليس.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "كان وأخواتها تدخل على الجملة الاسمية فـ:",
+     "options": [
+      "ترفع المبتدأ وتنصب الخبر",
+      "تنصب المبتدأ وترفع الخبر",
+      "تجرّ المبتدأ",
+      "تجزم الخبر"
+     ],
+     "answer": 0,
+     "why": "المبتدأ يصبح اسمها والخبر خبرها منصوبًا.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "إعراب (حارًّا) في: «كان الجو حارًّا»:",
+     "options": [
+      "خبر كان منصوب",
+      "خبر مرفوع",
+      "اسم كان",
+      "فاعل"
+     ],
+     "answer": 0,
+     "why": "الخبر بعد كان منصوب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "اسم الناسخ وخبره في: «أصبح الطقس مشرقًا»:",
+     "options": [
+      "الطقس: خبر، مشرقًا: اسم",
+      "الطقس: اسم أصبح، مشرقًا: خبرها",
+      "أصبح: اسم",
+      "مشرقًا: فاعل"
+     ],
+     "answer": 1,
+     "why": "اسم كان مرفوع وخبرها منصوب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "من أخوات إنّ:",
+     "options": [
+      "كان",
+      "أصبح",
+      "ليت",
+      "ظلّ"
+     ],
+     "answer": 2,
+     "why": "إنّ وأخواتها: إنّ، أنّ، كأنّ، لكنّ، ليت، لعلّ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "إنّ وأخواتها تدخل على الجملة الاسمية فـ:",
+     "options": [
+      "تنصب المبتدأ وترفع الخبر",
+      "ترفع المبتدأ وتنصب الخبر",
+      "تجرّ الخبر",
+      "تجزم الفعل"
+     ],
+     "answer": 0,
+     "why": "المبتدأ يسمى اسمها منصوبًا، والخبر يسمى خبرها مرفوعًا.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "صواب ما تحته خط: «إنَّ العلمُ نافعٌ»:",
+     "options": [
+      "إنَّ العلمَ نافعٌ",
+      "إنَّ العلمُ نافعًا",
+      "إنَّ العلمِ نافعٌ",
+      "إنَّ العلمَ نافعًا"
+     ],
+     "answer": 0,
+     "why": "اسم إن منصوب وخبرها مرفوع.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الحرف (ليت) يفيد:",
+     "options": [
+      "الترجي",
+      "التمني",
+      "التشبيه",
+      "الاستدراك"
+     ],
+     "answer": 1,
+     "why": "ليت للتمني: ليت الشباب يعود.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الحرف (لعلّ) يفيد:",
+     "options": [
+      "الترجي",
+      "التمني",
+      "التشبيه",
+      "الاستدراك"
+     ],
+     "answer": 0,
+     "why": "لعل للأمل في شيء ممكن.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الحرف (كأنّ) يفيد:",
+     "options": [
+      "التمني",
+      "التشبيه",
+      "الترجي",
+      "الاستدراك"
+     ],
+     "answer": 1,
+     "why": "كأن الجندي أسد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الحرف (لكنّ) يفيد:",
+     "options": [
+      "التمني",
+      "التشبيه",
+      "التوكيد فقط",
+      "الاستدراك"
+     ],
+     "answer": 3,
+     "why": "يأتي بعد كلام يحتاج إلى تصحيح.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "اسم (إنّ) في «إن التعاون مفيد»:",
+     "options": [
+      "التعاون",
+      "مفيد",
+      "إن",
+      "لا شيء"
+     ],
+     "answer": 0,
+     "why": "التعاون منصوب لأنه اسم إن.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الجملة التي فيها مبتدأ وخبر مرفوعان:",
+     "options": [
+      "إن العلم نور",
+      "العلم نور",
+      "كان العلم نورًا",
+      "ليت العلم نور"
+     ],
+     "answer": 1,
+     "why": "الأخريات دخل عليها ناسخ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الأسماء المثناة والمجموعة من الأسماء الخمسة تُعرب بـ:",
+     "options": [
+      "الحروف",
+      "الواو دائمًا",
+      "الحركات",
+      "الياء دائمًا"
+     ],
+     "answer": 2,
+     "why": "لا بد أن تكون الأسماء الخمسة مفردة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "الفعل الماضي هو فعل يدل على حدث:",
+     "options": [
+      "يحدث الآن",
+      "سيحدث",
+      "وقع وانتهى",
+      "يطلب القيام بعمل"
+     ],
+     "answer": 2,
+     "why": "مثل: كتبَ، سألَ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد نحوية",
+     "q": "فعل الأمر من الفعل (سأل):",
+     "options": [
+      "يسأل",
+      "سأل",
+      "سائل",
+      "اسأل"
+     ],
+     "answer": 3,
+     "why": "فعل الأمر للمخاطب: اسأل.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "سبب كتابة الهمزة على الألف في (رَأْس):",
+     "options": [
+      "الهمزة مكسورة",
+      "الهمزة مضمومة",
+      "الهمزة متطرفة",
+      "الهمزة ساكنة وقبلها مفتوح"
+     ],
+     "answer": 3,
+     "why": "الفتحة أقوى من السكون.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "سبب كتابة الهمزة على الألف في (سَأَل):",
+     "options": [
+      "الهمزة مفتوحة وقبلها مفتوح",
+      "الهمزة مضمومة",
+      "الهمزة مكسورة",
+      "قبلها ساكن"
+     ],
+     "answer": 0,
+     "why": "فتحة مع فتحة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (يَتَأَلَّم) تُكتب على:",
+     "options": [
+      "الألف",
+      "الواو",
+      "الياء",
+      "السطر"
+     ],
+     "answer": 0,
+     "why": "الهمزة مفتوحة وقبلها مفتوح.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (مُؤْمِن) تُكتب على:",
+     "options": [
+      "الألف",
+      "الياء",
+      "السطر",
+      "الواو"
+     ],
+     "answer": 3,
+     "why": "الهمزة ساكنة وقبلها مضموم.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (مُؤَتمر) تُكتب على:",
+     "options": [
+      "الألف",
+      "الياء",
+      "السطر",
+      "الواو"
+     ],
+     "answer": 3,
+     "why": "الضمة أقوى من الفتحة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (سُؤَال) تُكتب على:",
+     "options": [
+      "الواو",
+      "الألف",
+      "الياء",
+      "السطر"
+     ],
+     "answer": 0,
+     "why": "الضمة أقوى من الفتحة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (فُؤَاد) تُكتب على:",
+     "options": [
+      "الواو",
+      "الألف",
+      "الياء",
+      "السطر"
+     ],
+     "answer": 0,
+     "why": "الهمزة مفتوحة وقبلها مضموم.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (مَسْؤُول) تُكتب على:",
+     "options": [
+      "الألف",
+      "الياء",
+      "الواو",
+      "السطر"
+     ],
+     "answer": 2,
+     "why": "الهمزة مضمومة وقبلها ساكن.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (تَفَاؤُل) تُكتب على:",
+     "options": [
+      "الألف",
+      "الياء",
+      "الواو",
+      "السطر"
+     ],
+     "answer": 2,
+     "why": "الهمزة مضمومة وقبلها مفتوح.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (بِئْر) تُكتب على:",
+     "options": [
+      "الألف",
+      "الياء",
+      "الواو",
+      "السطر"
+     ],
+     "answer": 1,
+     "why": "الهمزة ساكنة وقبلها مكسور.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (سُئِل) تُكتب على:",
+     "options": [
+      "الألف",
+      "الياء",
+      "الواو",
+      "السطر"
+     ],
+     "answer": 1,
+     "why": "الكسرة أقوى الحركات.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (رَئِيس) تُكتب على:",
+     "options": [
+      "الياء",
+      "الألف",
+      "الواو",
+      "السطر"
+     ],
+     "answer": 0,
+     "why": "الهمزة مكسورة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (مَائِدة) تُكتب على:",
+     "options": [
+      "الألف",
+      "الواو",
+      "السطر",
+      "الياء"
+     ],
+     "answer": 3,
+     "why": "الهمزة مكسورة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (هَيْئَة) تُكتب على:",
+     "options": [
+      "الألف",
+      "الواو",
+      "السطر",
+      "الياء"
+     ],
+     "answer": 3,
+     "why": "الهمزة مفتوحة وقبلها ياء ساكنة، والياء تجلب النبرة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (طُمَأْنِينَة) تُكتب على:",
+     "options": [
+      "الواو",
+      "الياء",
+      "الألف",
+      "السطر"
+     ],
+     "answer": 2,
+     "why": "الهمزة ساكنة وقبلها مفتوح.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الصواب إملائيًا:",
+     "options": [
+      "المسئلة",
+      "المسؤلة",
+      "المسالة",
+      "المسألة"
+     ],
+     "answer": 3,
+     "why": "الهمزة مفتوحة وقبلها ساكن فتكتب على الألف.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة المتطرفة بعد فتحة تُكتب على:",
+     "options": [
+      "الواو",
+      "الياء",
+      "الألف",
+      "السطر"
+     ],
+     "answer": 2,
+     "why": "مثل: قرأَ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة المتطرفة بعد ضمة تُكتب على:",
+     "options": [
+      "الألف",
+      "الياء",
+      "السطر",
+      "الواو"
+     ],
+     "answer": 3,
+     "why": "مثل: لؤلؤ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة المتطرفة بعد كسرة تُكتب على:",
+     "options": [
+      "الألف",
+      "الواو",
+      "الياء",
+      "السطر"
+     ],
+     "answer": 2,
+     "why": "مثل: قارئ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة المتطرفة بعد ساكن تُكتب على:",
+     "options": [
+      "الألف",
+      "الواو",
+      "السطر",
+      "الياء"
+     ],
+     "answer": 2,
+     "why": "مثل: جزء، بدء.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "ترتيب الحركات من الأقوى إلى الأضعف:",
+     "options": [
+      "الكسرة ثم الضمة ثم الفتحة ثم السكون",
+      "الفتحة ثم الضمة ثم الكسرة ثم السكون",
+      "الضمة ثم الكسرة ثم الفتحة ثم السكون",
+      "السكون ثم الفتحة ثم الضمة ثم الكسرة"
+     ],
+     "answer": 0,
+     "why": "قاعدة كتابة الهمزة المتوسطة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (جُزْء) تُكتب على:",
+     "options": [
+      "الألف",
+      "السطر",
+      "الواو",
+      "الياء"
+     ],
+     "answer": 1,
+     "why": "متطرفة وقبلها ساكن.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (لُؤْلُؤ) الأخيرة تُكتب على:",
+     "options": [
+      "الألف",
+      "الياء",
+      "السطر",
+      "الواو"
+     ],
+     "answer": 3,
+     "why": "متطرفة وقبلها مضموم.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - قواعد إملائية",
+     "q": "الهمزة في (تَشَاؤُم) تُكتب على:",
+     "options": [
+      "الألف",
+      "الياء",
+      "الواو",
+      "السطر"
+     ],
+     "answer": 2,
+     "why": "مضمومة وقبلها مفتوح.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "الحسن بن الهيثم من علماء:",
+     "options": [
+      "العرب",
+      "اليونان",
+      "الصين",
+      "الهند"
+     ],
+     "answer": 0,
+     "why": "عالم عربي مسلم اشتهر بعلم المناظر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "وُلد الحسن بن الهيثم في مدينة:",
+     "options": [
+      "البصرة",
+      "القاهرة",
+      "دمشق",
+      "بغداد"
+     ],
+     "answer": 0,
+     "why": "ولد في البصرة بالعراق.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "اشتهر ابن الهيثم بكتابه:",
+     "options": [
+      "القانون في الطب",
+      "الجبر والمقابلة",
+      "رسالة الحي",
+      "المناظر"
+     ],
+     "answer": 3,
+     "why": "كتاب المناظر في علم البصريات.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "أول من اخترع الكاميرا (الغرفة المظلمة):",
+     "options": [
+      "الحسن بن الهيثم",
+      "جابر بن حيان",
+      "ابن سينا",
+      "الخوارزمي"
+     ],
+     "answer": 0,
+     "why": "اخترعها ابن الهيثم وسُميت الغرفة المظلمة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "عدد الثواني التي تُمنح لك في كل يوم كما جاء في نص الوقت:",
+     "options": [
+      "3600",
+      "86400",
+      "1440",
+      "24"
+     ],
+     "answer": 1,
+     "why": "24 × 60 × 60 = 86400.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "مرادف (يبتغي) هو:",
+     "options": [
+      "يترك",
+      "ينسى",
+      "يرفض",
+      "يطلب"
+     ],
+     "answer": 3,
+     "why": "من شعر الشباب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "مضاد كلمة (الفساد) هو:",
+     "options": [
+      "الصلاح",
+      "الفتنة",
+      "الخراب",
+      "الشر"
+     ],
+     "answer": 0,
+     "why": "الصلاح ضد الفساد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "مفرد كلمة (السُّبُل):",
+     "options": [
+      "سبل",
+      "سابل",
+      "سبّال",
+      "سبيل"
+     ],
+     "answer": 3,
+     "why": "السبل جمع سبيل.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "مفرد كلمة (الأقوام):",
+     "options": [
+      "قيم",
+      "أقوم",
+      "قائم",
+      "قوم"
+     ],
+     "answer": 3,
+     "why": "الأقوام جمع قوم.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "جمع كلمة (هبة):",
+     "options": [
+      "هبائب",
+      "هبات",
+      "هبوب",
+      "أهبة"
+     ],
+     "answer": 1,
+     "why": "جمع مؤنث سالم.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "مرادف كلمة (صحيحة) في درس اصنع قرارك:",
+     "options": [
+      "سليمة",
+      "خاطئة",
+      "ضعيفة",
+      "قديمة"
+     ],
+     "answer": 0,
+     "why": "صحيحة = سليمة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "مفرد كلمة (قرارات):",
+     "options": [
+      "قارر",
+      "قرار",
+      "مقرّر",
+      "قرر"
+     ],
+     "answer": 1,
+     "why": "قرارات جمع مؤنث سالم لـ قرار.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "مضاد كلمة (إيجابي):",
+     "options": [
+      "قوي",
+      "سلبي",
+      "جميل",
+      "جديد"
+     ],
+     "answer": 1,
+     "why": "الضد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "جمع كلمة (وقت):",
+     "options": [
+      "وقوت",
+      "وقتات",
+      "أوقات",
+      "أوقاتات"
+     ],
+     "answer": 2,
+     "why": "أوقات جمع تكسير.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - نصوص وفهم",
+     "q": "مفرد كلمة (الأذكياء):",
+     "options": [
+      "ذكاء",
+      "أذكى",
+      "ذكي",
+      "ذكّي"
+     ],
+     "answer": 2,
+     "why": "الأذكياء جمع ذكي.",
+     "src": "solved"
     }
    ]
   },
@@ -3910,6 +5041,1254 @@
      ],
      "answer": 3,
      "why": "Curious means wanting to know or learn more, like the friends looking around the school with curious eyes."
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "Tourists go to Khan El Khalili to ...",
+     "options": [
+      "visit ancient sites",
+      "buy souvenirs",
+      "play music",
+      "make furniture"
+     ],
+     "answer": 1,
+     "why": "Khan El Khalili is a market, so tourists buy souvenirs there.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "Tourists visit ancient sites in the ...",
+     "options": [
+      "morning",
+      "evening",
+      "night",
+      "afternoon"
+     ],
+     "answer": 0,
+     "why": "They go early in the morning, before it gets hot.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "We ... souvenirs from Khan El Khalili.",
+     "options": [
+      "do",
+      "sell",
+      "buy",
+      "eat"
+     ],
+     "answer": 2,
+     "why": "We buy souvenirs from a market.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "Tourists come to Egypt to ... the ancient sites.",
+     "options": [
+      "play",
+      "visit",
+      "have",
+      "read"
+     ],
+     "answer": 1,
+     "why": "We visit sites.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "Carpenters ... furniture in Damietta.",
+     "options": [
+      "run",
+      "watch",
+      "write",
+      "make"
+     ],
+     "answer": 3,
+     "why": "Carpenters make furniture.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "They spend a great day ... Aswan.",
+     "options": [
+      "of",
+      "in",
+      "off",
+      "from"
+     ],
+     "answer": 1,
+     "why": "We use 'in' with a city.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "His family learns many new things about the Egyptian ...",
+     "options": [
+      "Stadium",
+      "Science",
+      "Museum",
+      "Math"
+     ],
+     "answer": 2,
+     "why": "Museum fits: you learn about Egyptian history in a museum.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "I can climb the high ...",
+     "options": [
+      "river",
+      "way",
+      "mountain",
+      "lake"
+     ],
+     "answer": 2,
+     "why": "You climb a mountain.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "... are a kind of animals.",
+     "options": [
+      "Tablets",
+      "Kangaroos",
+      "Shorts",
+      "Vets"
+     ],
+     "answer": 1,
+     "why": "Kangaroos are animals.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "I like to ... photos with my phone.",
+     "options": [
+      "read",
+      "take",
+      "play",
+      "buy"
+     ],
+     "answer": 1,
+     "why": "We take photos.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "I ... fresh food.",
+     "options": [
+      "like",
+      "likes",
+      "liking",
+      "to like"
+     ],
+     "answer": 0,
+     "why": "With 'I' we use the base verb: like.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "What are you ...?",
+     "options": [
+      "do",
+      "does",
+      "doing",
+      "did"
+     ],
+     "answer": 2,
+     "why": "Present continuous: are + doing.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "Let's ... the rubbish out.",
+     "options": [
+      "read",
+      "take",
+      "play",
+      "buy"
+     ],
+     "answer": 1,
+     "why": "We take the rubbish out.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "He ... rice very much.",
+     "options": [
+      "like",
+      "likes",
+      "liking",
+      "to like"
+     ],
+     "answer": 1,
+     "why": "He + likes (he/she/it takes -s).",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "What are you ... now?",
+     "options": [
+      "draw",
+      "drew",
+      "drawing",
+      "draws"
+     ],
+     "answer": 2,
+     "why": "'now' with 'are' needs -ing: drawing.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "We ... football every day.",
+     "options": [
+      "play",
+      "plays",
+      "played",
+      "playing"
+     ],
+     "answer": 0,
+     "why": "We + base verb for habits.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "It ... snows in summer in Egypt.",
+     "options": [
+      "never",
+      "sometimes",
+      "often",
+      "ever"
+     ],
+     "answer": 0,
+     "why": "It does not snow in summer in Egypt, so 'never'.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 1",
+     "q": "'Inside' is the opposite of the word 'outside'.",
+     "options": [
+      "Incorrect",
+      "Inside",
+      "Strong",
+      "Helpful"
+     ],
+     "answer": 1,
+     "why": "Opposite of outside = inside.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "Plane journeys cause a lot of ...",
+     "options": [
+      "pollution",
+      "monuments",
+      "exercise",
+      "station"
+     ],
+     "answer": 0,
+     "why": "Planes produce pollution.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "The underlined word 'damage' means ...",
+     "options": [
+      "save",
+      "keep",
+      "create",
+      "destroy"
+     ],
+     "answer": 3,
+     "why": "Damage = destroy or harm.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "We visited a room with lots of ...",
+     "options": [
+      "jewelry",
+      "books",
+      "chairs",
+      "pens"
+     ],
+     "answer": 0,
+     "why": "Next question mentions bracelets and necklaces: jewelry room.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "There were bracelets and ... from Ancient Egypt.",
+     "options": [
+      "dresses",
+      "earrings",
+      "necklaces",
+      "shoes"
+     ],
+     "answer": 2,
+     "why": "Bracelets and necklaces are both jewelry.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "The underlined word 'pick up' means ...",
+     "options": [
+      "boil",
+      "give",
+      "lose",
+      "collect"
+     ],
+     "answer": 3,
+     "why": "Pick up = collect.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "We should keep the park ...",
+     "options": [
+      "untidy",
+      "clean",
+      "dirty",
+      "polluted"
+     ],
+     "answer": 1,
+     "why": "We keep it clean.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "When it's hot, people drink water and rest in the ...",
+     "options": [
+      "shade",
+      "sun",
+      "heat",
+      "dust"
+     ],
+     "answer": 0,
+     "why": "Shade is cool.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "It is windy and the sky is full of dark ...",
+     "options": [
+      "waves",
+      "glasses",
+      "plants",
+      "clouds"
+     ],
+     "answer": 3,
+     "why": "The sky has clouds.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "In ... weather, people should drink a lot of water.",
+     "options": [
+      "rainy",
+      "hot",
+      "cool",
+      "cold"
+     ],
+     "answer": 1,
+     "why": "Hot weather makes us thirsty.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "The streets are ... because it is raining heavily.",
+     "options": [
+      "dry",
+      "wet",
+      "dusty",
+      "rainy"
+     ],
+     "answer": 1,
+     "why": "Rain makes the streets wet.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "We wear hats to ... ourselves from the sun.",
+     "options": [
+      "heat",
+      "clean",
+      "grow",
+      "protect"
+     ],
+     "answer": 3,
+     "why": "We protect ourselves from the sun.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "What are you ..., Nada?",
+     "options": [
+      "do",
+      "does",
+      "did",
+      "doing"
+     ],
+     "answer": 3,
+     "why": "are + doing.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "I'm ... for the football game.",
+     "options": [
+      "practicing",
+      "practice",
+      "practiced",
+      "practices"
+     ],
+     "answer": 0,
+     "why": "I'm + -ing.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 2",
+     "q": "The countryside is ... than Cairo.",
+     "options": [
+      "dirtier",
+      "faster",
+      "noisier",
+      "quieter"
+     ],
+     "answer": 3,
+     "why": "The countryside is quieter than the city.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "Children need good ...",
+     "options": [
+      "food",
+      "education",
+      "health",
+      "all of these"
+     ],
+     "answer": 3,
+     "why": "Children need all of these.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "Scientists try to know when a volcano ...",
+     "options": [
+      "travels",
+      "erupts",
+      "melts",
+      "dies"
+     ],
+     "answer": 1,
+     "why": "A volcano erupts.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "John Montagu used bread and ... for the first sandwich.",
+     "options": [
+      "cheese",
+      "eggs",
+      "meat",
+      "chicken"
+     ],
+     "answer": 2,
+     "why": "The sandwich story: bread and meat.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "Ice cream has a long ...",
+     "options": [
+      "Arabic",
+      "math",
+      "history",
+      "English"
+     ],
+     "answer": 2,
+     "why": "A long history.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "There are a lot of ice cream ...",
+     "options": [
+      "flavors",
+      "flour",
+      "favor",
+      "flowers"
+     ],
+     "answer": 0,
+     "why": "Ice cream flavors.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "If you are a pedestrian, you have to be ...",
+     "options": [
+      "kind",
+      "careful",
+      "careless",
+      "bad"
+     ],
+     "answer": 1,
+     "why": "Pedestrians walk on roads, so they must be careful.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "Cairo Governorate is ... populated.",
+     "options": [
+      "densely",
+      "sparsely",
+      "slowly",
+      "quickly"
+     ],
+     "answer": 0,
+     "why": "Cairo has a lot of people: densely populated.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "Exercises help the ... to move around inside the body.",
+     "options": [
+      "blood",
+      "food",
+      "health",
+      "work"
+     ],
+     "answer": 0,
+     "why": "Exercise helps blood move.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "We shouldn't eat too ... sugar or salt.",
+     "options": [
+      "few",
+      "little",
+      "much",
+      "many"
+     ],
+     "answer": 2,
+     "why": "Sugar and salt are uncountable: too much.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "I went to the ... to send a letter.",
+     "options": [
+      "bank",
+      "library",
+      "museum",
+      "post office"
+     ],
+     "answer": 3,
+     "why": "You send letters from the post office.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "Clean the room by ..., Ali.",
+     "options": [
+      "yourself",
+      "himself",
+      "herself",
+      "myself"
+     ],
+     "answer": 0,
+     "why": "Talking to Ali: yourself.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "My favorite ... is football.",
+     "options": [
+      "sport",
+      "book",
+      "team",
+      "meal"
+     ],
+     "answer": 0,
+     "why": "Football is a sport.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "I am ... in watching films.",
+     "options": [
+      "interest",
+      "interested",
+      "interesting",
+      "interests"
+     ],
+     "answer": 1,
+     "why": "am interested in.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "... are you doing now, Adham?",
+     "options": [
+      "What",
+      "Where",
+      "How",
+      "Why"
+     ],
+     "answer": 0,
+     "why": "What are you doing.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "A paramedic helps people in an ...",
+     "options": [
+      "school",
+      "emergency",
+      "shop",
+      "park"
+     ],
+     "answer": 1,
+     "why": "Paramedics help in an emergency.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "A mechanic fixes ...",
+     "options": [
+      "clothes",
+      "vehicles",
+      "food",
+      "books"
+     ],
+     "answer": 1,
+     "why": "A mechanic fixes cars and vehicles.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "A traffic officer helps people ... the road.",
+     "options": [
+      "make",
+      "cross",
+      "build",
+      "draw"
+     ],
+     "answer": 1,
+     "why": "Cross the road.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "We use 'can' to talk about ...",
+     "options": [
+      "past",
+      "ability",
+      "place",
+      "time"
+     ],
+     "answer": 1,
+     "why": "Can expresses ability.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 3",
+     "q": "She is ... to speak English well.",
+     "options": [
+      "can",
+      "able",
+      "ability",
+      "be"
+     ],
+     "answer": 1,
+     "why": "She is able to.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "The main idea of the text is how to ... energy.",
+     "options": [
+      "waste",
+      "save",
+      "lose",
+      "sell"
+     ],
+     "answer": 1,
+     "why": "The lesson is Let's Use Energy Wisely.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "The underlined word 'pollute' means ...",
+     "options": [
+      "make dirty",
+      "make bright",
+      "make quiet",
+      "make strong"
+     ],
+     "answer": 0,
+     "why": "Pollute = make dirty.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "We use colored ... to make beautiful jewelry.",
+     "options": [
+      "stones",
+      "temples",
+      "papyrus",
+      "granite"
+     ],
+     "answer": 0,
+     "why": "Colored stones make jewelry.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "People described papyrus as a ... that lasts long.",
+     "options": [
+      "kind of food",
+      "golden stone",
+      "writing material",
+      "type of stone"
+     ],
+     "answer": 2,
+     "why": "Papyrus is a writing material.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "Minerals in Egypt are ... for our country.",
+     "options": [
+      "useless",
+      "late",
+      "important",
+      "dirty"
+     ],
+     "answer": 2,
+     "why": "Minerals are important.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "The underlined word 'shiny' means ...",
+     "options": [
+      "very dark",
+      "bright",
+      "cold",
+      "soft"
+     ],
+     "answer": 1,
+     "why": "Shiny = bright.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "Egypt builds big ... to produce electricity from water.",
+     "options": [
+      "mines",
+      "dams",
+      "islands",
+      "farms"
+     ],
+     "answer": 1,
+     "why": "Dams (like the High Dam) produce electricity.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "We should use water ... so we don't waste this important resource.",
+     "options": [
+      "badly",
+      "quickly",
+      "wisely",
+      "loudly"
+     ],
+     "answer": 2,
+     "why": "Wisely.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "You should turn ... lights and the computer when you finish using them.",
+     "options": [
+      "out",
+      "on",
+      "off",
+      "of"
+     ],
+     "answer": 2,
+     "why": "Turn off.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "Don't ... water when you have a bath.",
+     "options": [
+      "use",
+      "harm",
+      "waste",
+      "close"
+     ],
+     "answer": 2,
+     "why": "Don't waste water.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "Asmaa ... us every week.",
+     "options": [
+      "visits",
+      "visit",
+      "is visiting",
+      "visited"
+     ],
+     "answer": 0,
+     "why": "every week + she: visits.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "What time ... you leave for school every day?",
+     "options": [
+      "do",
+      "does",
+      "doing",
+      "did"
+     ],
+     "answer": 0,
+     "why": "Question with you in present simple: do.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "Egypt has many valuable treasures ... the ground.",
+     "options": [
+      "beside",
+      "off",
+      "under",
+      "next"
+     ],
+     "answer": 2,
+     "why": "Under the ground.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "We must ... our planet from pollution.",
+     "options": [
+      "forget",
+      "protect",
+      "use",
+      "leave"
+     ],
+     "answer": 1,
+     "why": "Protect.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "Gases from cars, buses and factories can ... the air.",
+     "options": [
+      "pollute",
+      "clean",
+      "charge",
+      "protect"
+     ],
+     "answer": 0,
+     "why": "Pollute.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 4",
+     "q": "Buzzing is the sound of ...",
+     "options": [
+      "butterflies",
+      "ants",
+      "grasshoppers",
+      "bees"
+     ],
+     "answer": 3,
+     "why": "Bees buzz.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "The Grand Egyptian Museum is in ...",
+     "options": [
+      "Luxor",
+      "Giza",
+      "Aswan",
+      "Alexandria"
+     ],
+     "answer": 1,
+     "why": "It is near the Pyramids in Giza.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "Visitors can buy souvenirs in the ...",
+     "options": [
+      "classroom",
+      "library",
+      "gift shop",
+      "ticket office"
+     ],
+     "answer": 2,
+     "why": "Gift shop.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "You must have a ... to enter a different country.",
+     "options": [
+      "visa",
+      "card",
+      "passport",
+      "bag"
+     ],
+     "answer": 2,
+     "why": "A passport.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "Go to the ... when you don't know where to go.",
+     "options": [
+      "toy shop",
+      "information desk",
+      "swimming pool",
+      "bedroom"
+     ],
+     "answer": 1,
+     "why": "Information desk.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "The tourist phoned the hotel to ... a room.",
+     "options": [
+      "pack",
+      "book",
+      "buy",
+      "sell"
+     ],
+     "answer": 1,
+     "why": "Book a room.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "To ... the plane you should have a ticket.",
+     "options": [
+      "fly",
+      "board",
+      "brochure",
+      "guide"
+     ],
+     "answer": 1,
+     "why": "Board the plane.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "Tourists can take a ... to learn more about the museum.",
+     "options": [
+      "suitcase",
+      "guided tour",
+      "swimming pool",
+      "restaurant"
+     ],
+     "answer": 1,
+     "why": "Guided tour.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "Benban Solar Park is near ...",
+     "options": [
+      "Cairo",
+      "Aswan",
+      "Luxor",
+      "Alexandria"
+     ],
+     "answer": 1,
+     "why": "Benban is near Aswan.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "Visitors can ask for help at the ...",
+     "options": [
+      "cafe",
+      "school",
+      "information desk",
+      "bus stop"
+     ],
+     "answer": 2,
+     "why": "Information desk.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "The word ... means worried.",
+     "options": [
+      "kind",
+      "nervous",
+      "friendly",
+      "funny"
+     ],
+     "answer": 1,
+     "why": "Nervous = worried.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "Jana is very ... She always helps people.",
+     "options": [
+      "helpful",
+      "nervous",
+      "shy",
+      "messy"
+     ],
+     "answer": 0,
+     "why": "Helpful.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "Amr is ... He shows respect to everyone.",
+     "options": [
+      "nervous",
+      "polite",
+      "messy",
+      "worried"
+     ],
+     "answer": 1,
+     "why": "Polite.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "Hana is ... She's worried about talking to people.",
+     "options": [
+      "shy",
+      "clever",
+      "funny",
+      "messy"
+     ],
+     "answer": 0,
+     "why": "Shy.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "The roof is the ... of the building.",
+     "options": [
+      "side",
+      "left",
+      "top",
+      "bottom"
+     ],
+     "answer": 2,
+     "why": "Top.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "We go to the club ... night.",
+     "options": [
+      "on",
+      "of",
+      "in",
+      "at"
+     ],
+     "answer": 3,
+     "why": "at night.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 5",
+     "q": "He is ... best friend.",
+     "options": [
+      "me",
+      "mine",
+      "my",
+      "I"
+     ],
+     "answer": 2,
+     "why": "Possessive adjective: my.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "Noor, Ahmed, and Farida were always looking for ways to ...",
+     "options": [
+      "play games",
+      "help",
+      "travel",
+      "sleep"
+     ],
+     "answer": 1,
+     "why": "The unit is The Water Savers: they wanted to help.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "The tap in the school bathroom kept ... even when no one used it.",
+     "options": [
+      "shining",
+      "breaking",
+      "dripping",
+      "closing"
+     ],
+     "answer": 2,
+     "why": "A tap drips.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "Water overflowed from a broken ... in the garden.",
+     "options": [
+      "window",
+      "pipe",
+      "door",
+      "chair"
+     ],
+     "answer": 1,
+     "why": "A broken pipe.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "Noor thought the water drops were too ... to waste.",
+     "options": [
+      "heavy",
+      "funny",
+      "hot",
+      "precious"
+     ],
+     "answer": 3,
+     "why": "Precious.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "Farida wanted them to be ...",
+     "options": [
+      "Water Savers",
+      "Teachers",
+      "Gardeners",
+      "Plumber"
+     ],
+     "answer": 0,
+     "why": "Water Savers.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "Using solar energy is good because it doesn't create ...",
+     "options": [
+      "electricity",
+      "pollution",
+      "jobs",
+      "sunlight"
+     ],
+     "answer": 1,
+     "why": "No pollution.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "He is proud ... his grandpa.",
+     "options": [
+      "in",
+      "to",
+      "of",
+      "off"
+     ],
+     "answer": 2,
+     "why": "proud of.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "He ... his friend last night.",
+     "options": [
+      "meet",
+      "met",
+      "meeting",
+      "meets"
+     ],
+     "answer": 1,
+     "why": "Past simple of meet = met.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "They ... the tomb of Tutankhamen in 1922.",
+     "options": [
+      "visited",
+      "discovered",
+      "cleaned",
+      "closed"
+     ],
+     "answer": 1,
+     "why": "Discovered.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "We use a ... to cut vegetables.",
+     "options": [
+      "knife",
+      "bowl",
+      "glass",
+      "fork"
+     ],
+     "answer": 0,
+     "why": "Knife.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "I play with my friends at the ...",
+     "options": [
+      "bank",
+      "museum",
+      "club",
+      "hospital"
+     ],
+     "answer": 2,
+     "why": "Club.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "In Egypt, football ... very popular.",
+     "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "answer": 1,
+     "why": "Football is.",
+     "src": "solved"
+    },
+    {
+     "unit": "Ministry Assessments - Unit 6",
+     "q": "He ... in the morning.",
+     "options": [
+      "drinking",
+      "drink",
+      "drinks",
+      "drank"
+     ],
+     "answer": 2,
+     "why": "Present habit with He: drinks.",
+     "src": "solved"
     }
    ]
   },
@@ -6097,6 +8476,1839 @@
      ],
      "answer": 3,
      "why": "الوسيط وحده لا يكفي."
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "العدد الذي يقبل القسمة على 6 و 3 معًا هو:",
+     "options": [
+      "33",
+      "12",
+      "21",
+      "9"
+     ],
+     "answer": 1,
+     "why": "12 ÷ 6 = 2 و 12 ÷ 3 = 4 بدون باقي. وكذلك 33 لا تقبل القسمة على 6.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "العدد الذي يقبل القسمة على 5 و 2 معًا هو:",
+     "options": [
+      "51",
+      "10",
+      "21",
+      "12"
+     ],
+     "answer": 1,
+     "why": "العدد يقبل القسمة على 5 و 2 معًا إذا كان رقم آحاده صفرًا.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "العدد الذي يقبل القسمة على 5 و 3 معًا هو:",
+     "options": [
+      "10",
+      "15",
+      "21",
+      "12"
+     ],
+     "answer": 1,
+     "why": "15 ÷ 5 = 3 و 15 ÷ 3 = 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "العدد 507 يقبل القسمة على:",
+     "options": [
+      "2",
+      "5",
+      "10",
+      "3"
+     ],
+     "answer": 3,
+     "why": "مجموع أرقامه 5+0+7 = 12 يقبل القسمة على 3، وآحاده 7 فلا يقبل 2 أو 5 أو 10.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "تحليل العدد 45 إلى عوامله الأولية هو:",
+     "options": [
+      "3 × 3 × 5",
+      "3 × 3 × 6",
+      "45 × 1",
+      "3 × 3"
+     ],
+     "answer": 0,
+     "why": "نقسم 45 على الأعداد الأولية حتى نصل إلى 1.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "تحليل العدد 30 إلى عوامله الأولية هو:",
+     "options": [
+      "2 × 3 × 5",
+      "2 × 3 × 6",
+      "30 × 1",
+      "2 × 3"
+     ],
+     "answer": 0,
+     "why": "نقسم 30 على الأعداد الأولية حتى نصل إلى 1.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "تحليل العدد 15 إلى عوامله الأولية هو:",
+     "options": [
+      "3 × 5",
+      "3 × 6",
+      "15 × 1",
+      "3"
+     ],
+     "answer": 0,
+     "why": "نقسم 15 على الأعداد الأولية حتى نصل إلى 1.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "تحليل العدد 60 إلى عوامله الأولية هو:",
+     "options": [
+      "2 × 2 × 3 × 5",
+      "2 × 2 × 3 × 6",
+      "60 × 1",
+      "2 × 2 × 3"
+     ],
+     "answer": 0,
+     "why": "نقسم 60 على الأعداد الأولية حتى نصل إلى 1.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(ع.م.أ) للعددين 9 و 6 يساوي:",
+     "options": [
+      "4",
+      "3",
+      "6",
+      "5"
+     ],
+     "answer": 1,
+     "why": "أكبر عدد يقسم 9 و 6 هو 3.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(ع.م.أ) للعددين 12 و 9 يساوي:",
+     "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+     ],
+     "answer": 0,
+     "why": "أكبر عدد يقسم 12 و 9 هو 3.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(ع.م.أ) للعددين 15 و 3 يساوي:",
+     "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+     ],
+     "answer": 0,
+     "why": "أكبر عدد يقسم 15 و 3 هو 3.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(ع.م.أ) للعددين 28 و 7 يساوي:",
+     "options": [
+      "7",
+      "8",
+      "14",
+      "9"
+     ],
+     "answer": 0,
+     "why": "أكبر عدد يقسم 28 و 7 هو 7.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(ع.م.أ) للعددين 15 و 9 يساوي:",
+     "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+     ],
+     "answer": 0,
+     "why": "أكبر عدد يقسم 15 و 9 هو 3.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(ع.م.أ) للعددين 35 و 15 يساوي:",
+     "options": [
+      "6",
+      "10",
+      "7",
+      "5"
+     ],
+     "answer": 3,
+     "why": "أكبر عدد يقسم 35 و 15 هو 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(ع.م.أ) للعددين 32 و 24 يساوي:",
+     "options": [
+      "9",
+      "16",
+      "10",
+      "8"
+     ],
+     "answer": 3,
+     "why": "أكبر عدد يقسم 32 و 24 هو 8.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(ع.م.أ) للعددين 8 و 4 يساوي:",
+     "options": [
+      "5",
+      "4",
+      "8",
+      "6"
+     ],
+     "answer": 1,
+     "why": "أكبر عدد يقسم 8 و 4 هو 4.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(ع.م.أ) للعددين 10 و 5 يساوي:",
+     "options": [
+      "5",
+      "6",
+      "10",
+      "7"
+     ],
+     "answer": 0,
+     "why": "أكبر عدد يقسم 10 و 5 هو 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(م.م.أ) للعددين 14 و 7 يساوي:",
+     "options": [
+      "28",
+      "14",
+      "13",
+      "21"
+     ],
+     "answer": 1,
+     "why": "أصغر مضاعف مشترك للعددين 14 و 7 هو 14.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(م.م.أ) للعددين 12 و 10 يساوي:",
+     "options": [
+      "60",
+      "72",
+      "120",
+      "59"
+     ],
+     "answer": 0,
+     "why": "أصغر مضاعف مشترك للعددين 12 و 10 هو 60.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(م.م.أ) للعددين 14 و 18 يساوي:",
+     "options": [
+      "140",
+      "126",
+      "252",
+      "125"
+     ],
+     "answer": 1,
+     "why": "أصغر مضاعف مشترك للعددين 14 و 18 هو 126.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(م.م.أ) للعددين 24 و 8 يساوي:",
+     "options": [
+      "48",
+      "24",
+      "23",
+      "32"
+     ],
+     "answer": 1,
+     "why": "أصغر مضاعف مشترك للعددين 24 و 8 هو 24.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(م.م.أ) للعددين 10 و 8 يساوي:",
+     "options": [
+      "50",
+      "40",
+      "80",
+      "39"
+     ],
+     "answer": 1,
+     "why": "أصغر مضاعف مشترك للعددين 10 و 8 هو 40.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(م.م.أ) للعددين 9 و 6 يساوي:",
+     "options": [
+      "27",
+      "36",
+      "18",
+      "17"
+     ],
+     "answer": 2,
+     "why": "أصغر مضاعف مشترك للعددين 9 و 6 هو 18.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(م.م.أ) للعددين 12 و 8 يساوي:",
+     "options": [
+      "36",
+      "24",
+      "48",
+      "23"
+     ],
+     "answer": 1,
+     "why": "أصغر مضاعف مشترك للعددين 12 و 8 هو 24.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "العددان 8 و 5 يسميان عددين:",
+     "options": [
+      "زوجيين",
+      "فرديين",
+      "غير أوليين",
+      "أوليين فيما بينهما"
+     ],
+     "answer": 3,
+     "why": "لأن (ع.م.أ) لهما = 1.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "عددان أوليان فيما بينهما حاصل ضربهما 36 هما:",
+     "options": [
+      "6 و 6",
+      "4 و 9",
+      "2 و 18",
+      "3 و 12"
+     ],
+     "answer": 1,
+     "why": "4 × 9 = 36 و (ع.م.أ) = 1.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "أصغر مقام مشترك للكسرين 1/8 و 3/4 هو:",
+     "options": [
+      "8",
+      "4",
+      "12",
+      "16"
+     ],
+     "answer": 0,
+     "why": "م.م.أ للعددين 8 و 4 = 8.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "أصغر مقام مشترك للكسرين 5/6 و 5/8 هو:",
+     "options": [
+      "48",
+      "24",
+      "14",
+      "12"
+     ],
+     "answer": 1,
+     "why": "م.م.أ للعددين 6 و 8 = 24.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "أصغر مقام مشترك للكسرين 1/21 و 3/7 هو:",
+     "options": [
+      "21",
+      "7",
+      "42",
+      "3"
+     ],
+     "answer": 0,
+     "why": "21 من مضاعفات 7.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "ناتج 2/3 + 3/4 =",
+     "options": [
+      "5/7",
+      "1 1/12",
+      "1 5/12",
+      "5/12"
+     ],
+     "answer": 2,
+     "why": "المقام المشترك 12: 8/12 + 9/12 = 17/12 = 1 5/12.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "أكبر عدد ممكن من الكراتين لتوزيع 24 علبة جبن و 12 علبة مربى بالتساوي هو:",
+     "options": [
+      "6",
+      "24",
+      "12",
+      "4"
+     ],
+     "answer": 2,
+     "why": "(ع.م.أ) للعددين 24 و 12 = 12.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "اشترى أحمد 28 تفاحة و 35 برتقالة. أكبر عدد من الأطباق بنفس العدد من كل نوع:",
+     "options": [
+      "4",
+      "5",
+      "7",
+      "14"
+     ],
+     "answer": 2,
+     "why": "(ع.م.أ) للعددين 28 و 35 = 7.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "اشترت لوجين 32 عبوة تونة و 40 عبوة لبن. أكبر عدد ممكن من الأكياس:",
+     "options": [
+      "8",
+      "4",
+      "16",
+      "10"
+     ],
+     "answer": 0,
+     "why": "(ع.م.أ) للعددين 32 و 40 = 8.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "اشترت تالا 45 قطعة شيكولاته و 15 قطعة كوكيز. أكبر عدد ممكن من الأصدقاء:",
+     "options": [
+      "5",
+      "45",
+      "9",
+      "15"
+     ],
+     "answer": 3,
+     "why": "(ع.م.أ) للعددين 45 و 15 = 15.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "باستخدام خاصية التوزيع: 36 + 12 =",
+     "options": [
+      "6 × (6 + 2)",
+      "12 × 4 × 1",
+      "36 × (1 + 12)",
+      "12 × (3 + 1)"
+     ],
+     "answer": 3,
+     "why": "(ع.م.أ) = 12 فنخرجه عامل مشترك: 12 × 4 = 48.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "باستخدام (ع.م.أ) و خاصية التوزيع: 24 + 18 =",
+     "options": [
+      "6 × (4 + 3)",
+      "4 × (6 + 5)",
+      "3 × (8 + 6) فقط",
+      "24 × (1 + 18)"
+     ],
+     "answer": 0,
+     "why": "(ع.م.أ) للعددين 24 و 18 = 6.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "باستخدام خاصية التوزيع: 42 + 28 =",
+     "options": [
+      "7 × (7 + 4)",
+      "2 × (21 + 12)",
+      "42 × (1 + 28)",
+      "14 × (3 + 2)"
+     ],
+     "answer": 3,
+     "why": "(ع.م.أ) = 14 فنخرجه عامل مشترك: 14 × 5 = 70.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "عدد الأعداد التي تقبل القسمة على 4 وتنحصر بين 10 و 50 (أكبر من 10 وأصغر من 50) هو:",
+     "options": [
+      "10",
+      "9",
+      "11",
+      "12"
+     ],
+     "answer": 0,
+     "why": "12 و16 و20 و24 و28 و32 و36 و40 و44 و48 = 10 أعداد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: القابلية للقسمة والعوامل والمضاعفات",
+     "q": "(2+3) × 5 = 2×5 + 3×5 تسمى خاصية:",
+     "options": [
+      "التبديل",
+      "الدمج",
+      "التوزيع",
+      "العنصر المحايد"
+     ],
+     "answer": 2,
+     "why": "خاصية التوزيع: ضرب العدد في مجموع.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد الصحيح الذي يعبر عن غوص حوت على عمق 22 مترًا تحت سطح البحر:",
+     "options": [
+      "22",
+      "0",
+      "-22",
+      "2"
+     ],
+     "answer": 2,
+     "why": "تحت سطح البحر يُعبَّر عنه بعدد سالب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد الصحيح الذي يمثل ربح أحمد 3000 جنيه:",
+     "options": [
+      "-3000",
+      "0",
+      "3000",
+      "300"
+     ],
+     "answer": 2,
+     "why": "الربح يمثل عددًا صحيحًا موجبًا.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد الذي ليس موجبًا وليس سالبًا هو:",
+     "options": [
+      "0",
+      "1",
+      "-1",
+      "2"
+     ],
+     "answer": 0,
+     "why": "الصفر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "المعكوس الجمعي للعدد -5 هو:",
+     "options": [
+      "-5",
+      "0",
+      "5",
+      "55"
+     ],
+     "answer": 2,
+     "why": "المعكوس الجمعي للعدد هو العدد المقابل له.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "المعكوس الجمعي للعدد 7 هو:",
+     "options": [
+      "-7",
+      "7",
+      "0",
+      "1/7"
+     ],
+     "answer": 0,
+     "why": "7 + (-7) = 0.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد الذي يمثل نقطة توازن الأعداد المتقابلة على خط الأعداد:",
+     "options": [
+      "1",
+      "0",
+      "-1",
+      "10"
+     ],
+     "answer": 1,
+     "why": "الصفر في المنتصف.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "أكبر عدد صحيح سالب هو:",
+     "options": [
+      "-1",
+      "0",
+      "-100",
+      "1"
+     ],
+     "answer": 0,
+     "why": "-1 أقرب سالب للصفر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "أصغر عدد صحيح موجب هو:",
+     "options": [
+      "0",
+      "-1",
+      "2",
+      "1"
+     ],
+     "answer": 3,
+     "why": "1.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "أيهما أكبر: -15 أم -1؟",
+     "options": [
+      "-1",
+      "-15",
+      "متساويان",
+      "لا يمكن المقارنة"
+     ],
+     "answer": 0,
+     "why": "على خط الأعداد -1 أقرب لليمين.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد الصحيح الذي على يمين -5 مباشرة هو:",
+     "options": [
+      "-6",
+      "5",
+      "-4",
+      "-5"
+     ],
+     "answer": 2,
+     "why": "الذي يمين العدد أكبر منه بواحد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد الصحيح الذي على يسار -7 مباشرة هو:",
+     "options": [
+      "-6",
+      "7",
+      "-8",
+      "0"
+     ],
+     "answer": 2,
+     "why": "يسار العدد أصغر منه بواحد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد الصحيح الذي يعبر عن تجمد سائل عند درجتين تحت الصفر:",
+     "options": [
+      "2",
+      "-2",
+      "0",
+      "-20"
+     ],
+     "answer": 1,
+     "why": "تحت الصفر = سالب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "أي من الأعداد التالية ينتمي إلى مجموعة الأعداد الطبيعية؟",
+     "options": [
+      "-5",
+      "2",
+      "2.25",
+      "-1/2"
+     ],
+     "answer": 1,
+     "why": "الأعداد الطبيعية: 0، 1، 2، 3 ... (الكتاب: 0 أو الأعداد الموجبة).",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد 0.25 يكتب على صورة a/b في أبسط صورة:",
+     "options": [
+      "1/25",
+      "1/4",
+      "25/10",
+      "2/5"
+     ],
+     "answer": 1,
+     "why": "0.25 = 25/100 = 1/4.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد 0.75 يكتب على صورة كسر اعتيادي في أبسط صورة:",
+     "options": [
+      "75/10",
+      "3/4",
+      "1/75",
+      "7/5"
+     ],
+     "answer": 1,
+     "why": "75/100 = 3/4.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد 0.50 يكتب على صورة كسر اعتيادي في أبسط صورة:",
+     "options": [
+      "5/100",
+      "1/2",
+      "1/5",
+      "50/10"
+     ],
+     "answer": 1,
+     "why": "50/100 = 1/2.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد 3.25 على صورة عدد كسري في أبسط صورة:",
+     "options": [
+      "3 1/25",
+      "3 2/5",
+      "3 25/10",
+      "3 1/4"
+     ],
+     "answer": 3,
+     "why": "0.25 = 1/4.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "العدد 3.28 على صورة عدد كسري في أبسط صورة:",
+     "options": [
+      "3 7/25",
+      "3 28/10",
+      "3 1/4",
+      "3 14/50"
+     ],
+     "answer": 0,
+     "why": "0.28 = 28/100 = 7/25.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "أي العددين أكبر: -2.5 أم 0.5؟",
+     "options": [
+      "-2.5",
+      "متساويان",
+      "0.5",
+      "لا يمكن"
+     ],
+     "answer": 2,
+     "why": "أي عدد موجب أكبر من أي عدد سالب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "المقارنة الصحيحة: -2.4 ... -0.3",
+     "options": [
+      "-2.4 < -0.3",
+      "-2.4 > -0.3",
+      "-2.4 = -0.3",
+      "لا يمكن المقارنة"
+     ],
+     "answer": 0,
+     "why": "-0.3 أقرب للصفر فهو أكبر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "ترتيب الأعداد -1.5 ، 0.4 ، 1.8 ، -2.9 ، 0 تصاعديًا:",
+     "options": [
+      "-2.9 ، -1.5 ، 0 ، 0.4 ، 1.8",
+      "-1.5 ، -2.9 ، 0 ، 0.4 ، 1.8",
+      "1.8 ، 0.4 ، 0 ، -1.5 ، -2.9",
+      "0 ، 0.4 ، 1.8 ، -1.5 ، -2.9"
+     ],
+     "answer": 0,
+     "why": "من الأصغر للأكبر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "عدد نسبي يقع بين 1.34 و 1.35:",
+     "options": [
+      "1.345",
+      "1.36",
+      "1.33",
+      "1.35"
+     ],
+     "answer": 0,
+     "why": "1.34 < 1.345 < 1.35.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "القيمة المطلقة للعدد -19 تساوي:",
+     "options": [
+      "-19",
+      "0",
+      "1",
+      "19"
+     ],
+     "answer": 3,
+     "why": "القيمة المطلقة هي بُعد العدد عن الصفر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "|-9| + |8| =",
+     "options": [
+      "1",
+      "-17",
+      "17",
+      "-1"
+     ],
+     "answer": 2,
+     "why": "9 + 8 = 17.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "|2| + |-3| =",
+     "options": [
+      "-1",
+      "5",
+      "1",
+      "6"
+     ],
+     "answer": 1,
+     "why": "2 + 3 = 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "قيمة x إذا كان |x| = 9:",
+     "options": [
+      "9 أو -9",
+      "9 فقط",
+      "-9 فقط",
+      "0"
+     ],
+     "answer": 0,
+     "why": "لأن بُعد كل منهما عن الصفر 9.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "قيمة a إذا كان a = |-22|:",
+     "options": [
+      "-22",
+      "22",
+      "0",
+      "44"
+     ],
+     "answer": 1,
+     "why": "القيمة المطلقة دائمًا غير سالبة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "أيهما أقرب لسطح البحر: غواصة على عمق 15 م أم سمكة على عمق 10 م؟",
+     "options": [
+      "الغواصة",
+      "متساويان",
+      "لا يمكن",
+      "السمكة"
+     ],
+     "answer": 3,
+     "why": "|-10| < |-15|.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "|-7| تساوي:",
+     "options": [
+      "-7",
+      "0",
+      "7",
+      "14"
+     ],
+     "answer": 2,
+     "why": "القيمة المطلقة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "المقارنة الصحيحة: |-5| ... |3|",
+     "options": [
+      "|-5| > |3|",
+      "|-5| < |3|",
+      "|-5| = |3|",
+      "لا يمكن"
+     ],
+     "answer": 0,
+     "why": "5 > 3.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "المعكوس الجمعي للقيمة |-7| هو:",
+     "options": [
+      "-7",
+      "7",
+      "0",
+      "-1/7"
+     ],
+     "answer": 0,
+     "why": "|-7| = 7 ومعكوسه -7.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الأعداد النسبية",
+     "q": "الأعداد الصحيحة مجموعة ... من مجموعة الأعداد النسبية:",
+     "options": [
+      "جزئية",
+      "ليست جزئية",
+      "لا تنتمي",
+      "مساوية"
+     ],
+     "answer": 0,
+     "why": "كل عدد صحيح هو عدد نسبي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "أي مما يلي مقدار جبري؟",
+     "options": [
+      "55 + 3",
+      "5b - 2c",
+      "(4 + 6)",
+      "8 - 0.234"
+     ],
+     "answer": 1,
+     "why": "المقدار الجبري يحتوي على متغير.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "أي مما يلي تعبير عددي (ليس به متغير)؟",
+     "options": [
+      "2x + s + 8",
+      "55 + 3",
+      "5x + 7",
+      "3y + 3"
+     ],
+     "answer": 1,
+     "why": "لا يحتوي على متغير.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "أي التعبيرات التالية لا يمثل مقدارًا جبريًا؟",
+     "options": [
+      "3x + 2y",
+      "x = 4",
+      "5x + 3",
+      "4m - 5"
+     ],
+     "answer": 1,
+     "why": "x = 4 معادلة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "عدد حدود المقدار الجبري 8x + 3 + 5y + 7 هو:",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 2,
+     "why": "الحدود: 8x و 3 و 5y و 7.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "معامل الحد الجبري في المقدار 7x - 4 هو:",
+     "options": [
+      "4",
+      "-4",
+      "7",
+      "x"
+     ],
+     "answer": 2,
+     "why": "معامل x هو 7.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "الحد الجبري الذي معامله 5 هو:",
+     "options": [
+      "n5",
+      "5n",
+      "n - 5",
+      "n"
+     ],
+     "answer": 1,
+     "why": "5n معامله 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "المقدار الجبري لضعف عدد n:",
+     "options": [
+      "2n",
+      "n + 2",
+      "n/2",
+      "n - 2"
+     ],
+     "answer": 0,
+     "why": "ضعف العدد = 2 × n.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "المقدار الجبري لـ 'مجموع m و 23':",
+     "options": [
+      "m - 23",
+      "m + 23",
+      "23m",
+      "m ÷ 23"
+     ],
+     "answer": 1,
+     "why": "مجموع = جمع.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "خمس العدد n يكتب:",
+     "options": [
+      "n ÷ 5",
+      "5n",
+      "n - 5",
+      "n + 5"
+     ],
+     "answer": 0,
+     "why": "الخمس = القسمة على 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "عمري الآن y سنة. عمري بعد 5 سنوات:",
+     "options": [
+      "y - 5",
+      "5y",
+      "y ÷ 5",
+      "y + 5"
+     ],
+     "answer": 3,
+     "why": "نضيف 5 إلى y.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "لدى x قلمًا وأعطيت أختي 3 أقلام. المتبقي:",
+     "options": [
+      "x - 3",
+      "x + 3",
+      "3x",
+      "x ÷ 3"
+     ],
+     "answer": 0,
+     "why": "نطرح 3 من x.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "الصورة الأسية للعدد الذي أساسه 2 وأسه 3 هي:",
+     "options": [
+      "3²",
+      "2 × 3",
+      "2 + 3",
+      "2³"
+     ],
+     "answer": 3,
+     "why": "الأساس 2 والأس 3.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "الصورة الأسية للعدد 6 × 6 × 6 × 6:",
+     "options": [
+      "6⁴",
+      "4⁶",
+      "6 × 4",
+      "24"
+     ],
+     "answer": 0,
+     "why": "6 مضروبة في نفسها 4 مرات.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 3³ =",
+     "options": [
+      "9",
+      "27",
+      "6",
+      "81"
+     ],
+     "answer": 1,
+     "why": "3 × 3 × 3 = 27.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 9² =",
+     "options": [
+      "18",
+      "81",
+      "99",
+      "27"
+     ],
+     "answer": 1,
+     "why": "9 × 9 = 81.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 1⁶ =",
+     "options": [
+      "1",
+      "6",
+      "0",
+      "16"
+     ],
+     "answer": 0,
+     "why": "1 مضروبة في نفسها أي عدد من المرات = 1.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 2⁴ =",
+     "options": [
+      "8",
+      "16",
+      "24",
+      "6"
+     ],
+     "answer": 1,
+     "why": "2×2×2×2 = 16.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 5² =",
+     "options": [
+      "10",
+      "25",
+      "52",
+      "7"
+     ],
+     "answer": 1,
+     "why": "5 × 5 = 25.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "في الصورة الأسية 4³ الأساس هو:",
+     "options": [
+      "3",
+      "12",
+      "64",
+      "4"
+     ],
+     "answer": 3,
+     "why": "الأساس هو العدد المكرر في الضرب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 25 × (15 - 9) ÷ 3 تُحسب أولًا:",
+     "options": [
+      "الضرب",
+      "القسمة",
+      "الجمع",
+      "ما بين القوسين"
+     ],
+     "answer": 3,
+     "why": "ترتيب العمليات: الأقواس ثم الأسس ثم الضرب والقسمة ثم الجمع والطرح.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 3 × (15 - 9) =",
+     "options": [
+      "36",
+      "6",
+      "30",
+      "18"
+     ],
+     "answer": 3,
+     "why": "3 × 6 = 18.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 18 ÷ (6 - 3)² + 4 × 2 =",
+     "options": [
+      "12",
+      "11",
+      "10",
+      "8"
+     ],
+     "answer": 2,
+     "why": "(3)² = 9، 18 ÷ 9 = 2، 4×2 = 8، 2 + 8 = 10.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 5x - 3x عندما x = 2:",
+     "options": [
+      "4",
+      "2",
+      "16",
+      "10"
+     ],
+     "answer": 0,
+     "why": "5×2 - 3×2 = 10 - 6 = 4.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 3z + 9 عندما z = 1:",
+     "options": [
+      "13",
+      "9",
+      "12",
+      "39"
+     ],
+     "answer": 2,
+     "why": "3 + 9 = 12.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 10y - 2 × 2 عندما y = 0.5:",
+     "options": [
+      "5",
+      "6",
+      "1",
+      "0"
+     ],
+     "answer": 2,
+     "why": "10×0.5 = 5 ثم 5 - 4 = 1.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "قيمة 16 ÷ (10x - 3) عندما x = 0.5:",
+     "options": [
+      "4",
+      "16",
+      "2",
+      "8"
+     ],
+     "answer": 3,
+     "why": "10×0.5 = 5، 5 - 3 = 2، 16 ÷ 2 = 8.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "المقدار المكافئ لـ 3(x + 5) هو:",
+     "options": [
+      "3x + 15",
+      "3x + 5",
+      "2x + 15",
+      "3x + 8"
+     ],
+     "answer": 0,
+     "why": "نوزع 3 على الحدين.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "هل 3(3x + 1) و 9x + 3 مقداران متكافئان؟",
+     "options": [
+      "نعم",
+      "لا",
+      "أحيانًا",
+      "لا يمكن الحكم"
+     ],
+     "answer": 0,
+     "why": "3(3x+1) = 9x + 3.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "هل 2(3x + 1) و 6x + 2 مقداران متكافئان؟",
+     "options": [
+      "نعم",
+      "لا",
+      "فقط عند x = 0",
+      "لا يمكن الحكم"
+     ],
+     "answer": 0,
+     "why": "2×3x = 6x و 2×1 = 2.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "المقداران 2(x + 3) و 2x + 3:",
+     "options": [
+      "غير متكافئين",
+      "متكافئان",
+      "متساويان دائمًا",
+      "لا يمكن الحكم"
+     ],
+     "answer": 0,
+     "why": "2(x+3) = 2x + 6 وليس 2x + 3.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: المقادير الجبرية والأسس",
+     "q": "ثمن الكتاب 20 جنيهًا وقسيمة خصم 10 جنيهات. المبلغ لشراء b كتاب:",
+     "options": [
+      "20b + 10",
+      "20b - 10",
+      "10b - 20",
+      "20 - 10b"
+     ],
+     "answer": 1,
+     "why": "سعر الكتب - الخصم.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "المعادلة هي جملة رياضية:",
+     "options": [
+      "بها علامة أكبر من",
+      "بها حدود متشابهة فقط",
+      "ليس بها أعداد",
+      "بها علامة يساوي"
+     ],
+     "answer": 3,
+     "why": "مثال: x + 1 = 8.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "حل المعادلة x + 1 = 8:",
+     "options": [
+      "9",
+      "8",
+      "6",
+      "7"
+     ],
+     "answer": 3,
+     "why": "x = 8 - 1 = 7.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "حل المعادلة m + 5 = 12:",
+     "options": [
+      "17",
+      "5",
+      "7",
+      "8"
+     ],
+     "answer": 2,
+     "why": "m = 12 - 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "حل المعادلة m - 4 = 7:",
+     "options": [
+      "11",
+      "3",
+      "28",
+      "7"
+     ],
+     "answer": 0,
+     "why": "m = 7 + 4.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "حل المعادلة N - 7 = 5:",
+     "options": [
+      "12",
+      "2",
+      "-2",
+      "35"
+     ],
+     "answer": 0,
+     "why": "N = 5 + 7.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "حل المعادلة x + 85 = 120:",
+     "options": [
+      "205",
+      "35",
+      "45",
+      "25"
+     ],
+     "answer": 1,
+     "why": "x = 120 - 85.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "قيمة a التي تحقق المعادلة 5a = 15:",
+     "options": [
+      "10",
+      "75",
+      "5",
+      "3"
+     ],
+     "answer": 3,
+     "why": "a = 15 ÷ 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "أي مما يلي معادلة؟",
+     "options": [
+      "m + 5 = 12",
+      "y > 10",
+      "x < 5",
+      "z ≥ 3"
+     ],
+     "answer": 0,
+     "why": "المعادلة بها علامة يساوي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "أي مما يلي متباينة؟",
+     "options": [
+      "3z = 21",
+      "x + 7 = 15",
+      "5a = 15",
+      "y > 12"
+     ],
+     "answer": 3,
+     "why": "المتباينة بها علامة أكبر أو أصغر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "الرمز الذي يعبر عن 'y أكبر من أو تساوي 6':",
+     "options": [
+      "y > 6",
+      "y ≤ 6",
+      "y = 6",
+      "y ≥ 6"
+     ],
+     "answer": 3,
+     "why": "أكبر من أو يساوي ≥.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "أقصى ارتفاع مسموح تحت كوبري 2.8 م. المتباينة:",
+     "options": [
+      "h ≥ 2.8",
+      "h = 2.8",
+      "h ≤ 2.8",
+      "h > 2.8"
+     ],
+     "answer": 2,
+     "why": "الارتفاع أقل من أو يساوي الحد الأقصى.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "أصغر عدد صحيح يحقق المتباينة x ≥ -6:",
+     "options": [
+      "-7",
+      "0",
+      "-6",
+      "-5"
+     ],
+     "answer": 2,
+     "why": "الأعداد الصحيحة التي ≥ -6 تبدأ من -6.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "من حلول المتباينة y > -1 في الأعداد الصحيحة:",
+     "options": [
+      "-1",
+      "0",
+      "-2",
+      "-3"
+     ],
+     "answer": 1,
+     "why": "الأعداد الأكبر من -1: 0، 1، 2...",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الرابعة: المعادلات والمتباينات",
+     "q": "مبلغ التبرع x أكثر من أو يساوي 50 جنيهًا. المتباينة:",
+     "options": [
+      "x ≤ 50",
+      "x < 50",
+      "x ≥ 50",
+      "x = 50"
+     ],
+     "answer": 2,
+     "why": "أكثر من أو يساوي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "المتغير المستقل هو المتغير الذي:",
+     "options": [
+      "تعتمد قيمته على غيره",
+      "لا يتغير",
+      "يحدد قيم المتغير الآخر",
+      "يساوي صفرًا"
+     ],
+     "answer": 2,
+     "why": "والتابع تعتمد قيمته على المستقل.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "المتغير التابع هو المتغير الذي:",
+     "options": [
+      "يحدد قيمة غيره",
+      "ثابت دائمًا",
+      "تعتمد قيمته على المتغير الآخر",
+      "لا يوجد في المعادلة"
+     ],
+     "answer": 2,
+     "why": "مثل التكلفة الكلية التي تعتمد على عدد الأشخاص.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "تكلفة دخول الحديقة 10 جنيهات للفرد. المتغير المستقل:",
+     "options": [
+      "التكلفة الإجمالية",
+      "10 جنيهات",
+      "الحديقة",
+      "عدد الأفراد"
+     ],
+     "answer": 3,
+     "why": "التكلفة الإجمالية تتوقف على عدد الأفراد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "عائلة من 4 أفراد، دخول الحديقة 10 جنيهات للفرد. التكلفة الإجمالية:",
+     "options": [
+      "14 جنيهًا",
+      "10 جنيهات",
+      "4 جنيهات",
+      "40 جنيهًا"
+     ],
+     "answer": 3,
+     "why": "4 × 10 = 40.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "كلما زاد عدد أشجار الفاكهة زادت كمية الحصاد. المتغير التابع:",
+     "options": [
+      "عدد الأشجار",
+      "كمية الفاكهة المحصودة",
+      "اسم المزارع",
+      "الأرض"
+     ],
+     "answer": 1,
+     "why": "الكمية تعتمد على عدد الأشجار.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "سيارة تقطع 8 كم لكل لتر وقود. المسافة d بعد l لتر:",
+     "options": [
+      "d = 8l",
+      "d = l + 8",
+      "d = 8 ÷ l",
+      "l = 8d"
+     ],
+     "answer": 0,
+     "why": "المسافة = 8 × عدد اللترات.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "كلما زاد عدد العمال قل الوقت اللازم. المتغير التابع:",
+     "options": [
+      "عدد العمال",
+      "البناء",
+      "الوقت المستغرق",
+      "الأجر"
+     ],
+     "answer": 2,
+     "why": "الوقت يعتمد على عدد العمال.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "اشتراك النادي 150 جنيهًا + 20 جنيهًا لكل حصة إضافية. المتغير المستقل:",
+     "options": [
+      "الاشتراك الكلي",
+      "عدد الحصص الإضافية",
+      "150",
+      "20"
+     ],
+     "answer": 1,
+     "why": "التكلفة الكلية تعتمد على الحصص.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "المعادلة الصحيحة للاشتراك السابق (c التكلفة و x عدد الحصص):",
+     "options": [
+      "c = 20 + 150x",
+      "c = 170x",
+      "c = 150 + 20x",
+      "c = 150x + 20"
+     ],
+     "answer": 2,
+     "why": "150 ثابتة + 20 لكل حصة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "في المعادلة y = 3x المتغير التابع هو:",
+     "options": [
+      "y",
+      "x",
+      "3",
+      "لا يوجد"
+     ],
+     "answer": 0,
+     "why": "y تعتمد على x.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+     "q": "شتلة ارتفاعها 10 سم وتزيد 0.5 سم كل يوم. الارتفاع E بعد D يوم:",
+     "options": [
+      "E = 10D + 0.5",
+      "E = 0.5 + 10D",
+      "E = 10.5D",
+      "E = 10 + 0.5D"
+     ],
+     "answer": 3,
+     "why": "الارتفاع الابتدائي + الزيادة اليومية × الأيام.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "الوسط الحسابي للقيم 6 ، 4 ، 5 ، 2 ، 8 يساوي:",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "25"
+     ],
+     "answer": 1,
+     "why": "المجموع 25 ÷ 5 = 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "الوسط الحسابي للقيم 8 ، 4 ، 5 ، 3 (عدد الأقلام) يساوي:",
+     "options": [
+      "4",
+      "6",
+      "20",
+      "5"
+     ],
+     "answer": 3,
+     "why": "المجموع 20 ÷ 4 = 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "الوسط الحسابي للقيم 6 ، 3 ، 8 ، 2 ، 4 ، 7 يساوي:",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "30"
+     ],
+     "answer": 1,
+     "why": "المجموع 30 ÷ 6 = 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "الوسط الحسابي للقيم 3 ، 5 ، 4 ، 7 ، 6 ، 7 ، 3 يساوي:",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 1,
+     "why": "المجموع 35 ÷ 7 = 5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "الوسط الحسابي للقيم 9 ، 12 ، 7 ، 8 يساوي:",
+     "options": [
+      "9",
+      "8",
+      "10",
+      "36"
+     ],
+     "answer": 0,
+     "why": "المجموع 36 ÷ 4 = 9.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "المنوال للقيم 12 ، 7 ، 13 ، 10 ، 7 ، 8 ، 0 ، 7:",
+     "options": [
+      "0",
+      "13",
+      "7",
+      "10"
+     ],
+     "answer": 2,
+     "why": "7 تكررت أكثر من غيرها.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "الوسيط للقيم 12 ، 7 ، 13 ، 10 ، 7 ، 8 ، 0 ، 7:",
+     "options": [
+      "7",
+      "7.5",
+      "8",
+      "10"
+     ],
+     "answer": 1,
+     "why": "بعد الترتيب 0،7،7،7،8،10،12،13 الوسيط (7+8) ÷ 2 = 7.5.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "القيمة المتطرفة في 12 ، 7 ، 13 ، 10 ، 7 ، 8 ، 0 ، 7:",
+     "options": [
+      "7",
+      "0",
+      "13",
+      "8"
+     ],
+     "answer": 1,
+     "why": "0 أبعد القيم عن باقي القيم.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "الوسط الحسابي للقيم 12 ، 7 ، 13 ، 10 ، 7 ، 8 ، 0 ، 7 يساوي:",
+     "options": [
+      "7",
+      "9",
+      "8",
+      "10"
+     ],
+     "answer": 2,
+     "why": "المجموع 64 ÷ 8 = 8.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "القيمة المتطرفة تجعل الوسط الحسابي:",
+     "options": [
+      "غير ممثل جيدًا للبيانات",
+      "أدق",
+      "مساويًا للمنوال دائمًا",
+      "صفرًا"
+     ],
+     "answer": 0,
+     "why": "تسحب الوسط ناحيتها.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "النقطة التي تتوازن عندها البيانات على جانبيها تسمى:",
+     "options": [
+      "المدى",
+      "نقطة التوازن (الوسط الحسابي)",
+      "المنوال",
+      "القيمة المتطرفة"
+     ],
+     "answer": 1,
+     "why": "نقطة التوازن.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "المدى للقيم 3 ، 9 ، 5 ، 14 يساوي:",
+     "options": [
+      "14",
+      "11",
+      "3",
+      "17"
+     ],
+     "answer": 1,
+     "why": "أكبر قيمة - أصغر قيمة = 14 - 3.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "من مقاييس النزعة المركزية:",
+     "options": [
+      "المدى",
+      "القيمة المتطرفة",
+      "الرسم البياني",
+      "الوسط الحسابي"
+     ],
+     "answer": 3,
+     "why": "الوسط والوسيط والمنوال.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
+     "q": "المدى هو أحد مقاييس:",
+     "options": [
+      "الانتشار",
+      "النزعة المركزية",
+      "الاحتمال",
+      "الهندسة"
+     ],
+     "answer": 0,
+     "why": "المدى يقيس مدى تباعد القيم.",
+     "src": "solved"
     }
    ]
   },
@@ -8917,6 +13129,1202 @@
      ],
      "answer": 0,
      "why": "من جهود مصر: إنشاء المتحف المصري الكبير وتطوير منطقة الأهرامات وبناء مدن سياحية جديدة كالعلمين الجديدة وتنظيم موكب المومياوات."
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "أكبر الدول العربية مساحةً وأصغرها على الترتيب:",
+     "options": [
+      "السودان والكويت",
+      "الجزائر والبحرين",
+      "السعودية وقطر",
+      "مصر وجيبوتي"
+     ],
+     "answer": 1,
+     "why": "أكبرها الجزائر وأصغرها البحرين.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "موقع الوطن العربي بالنسبة لليابس والماء يسمى:",
+     "options": [
+      "الموقع الفلكي",
+      "الموقع الجغرافي",
+      "الموقع الاقتصادي",
+      "الموقع الطبيعي"
+     ],
+     "answer": 1,
+     "why": "الموقع الجغرافي هو موقع المكان بالنسبة لليابس والماء.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "موقع الوطن العربي بالنسبة لدوائر العرض وخطوط الطول يسمى:",
+     "options": [
+      "الموقع الجغرافي",
+      "الموقع الفلكي",
+      "الموقع النسبي",
+      "الموقع التاريخي"
+     ],
+     "answer": 1,
+     "why": "هذا هو تعريف الموقع الفلكي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "يحد الوطن العربي من الشرق:",
+     "options": [
+      "المحيط الأطلسي",
+      "خليج عمان وبحر العرب",
+      "البحر المتوسط",
+      "المحيط الهادي"
+     ],
+     "answer": 1,
+     "why": "يحده من الشرق خليج عمان والخليج العربي وبحر العرب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "المضيق الذي يشرف عليه الوطن العربي بين البحر الأحمر وخليج عدن هو:",
+     "options": [
+      "مضيق البسفور",
+      "مضيق باب المندب",
+      "مضيق جبل طارق",
+      "مضيق ملقا"
+     ],
+     "answer": 1,
+     "why": "باب المندب يربط البحر الأحمر بخليج عدن.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "العنصر المختلف: مضيق هرمز - باب المندب - جبل طارق - البسفور",
+     "options": [
+      "مضيق هرمز",
+      "مضيق باب المندب",
+      "مضيق جبل طارق",
+      "مضيق البسفور"
+     ],
+     "answer": 3,
+     "why": "البسفور تشرف عليه تركيا وليس الوطن العربي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "العنصر المختلف: الكعبة المشرفة - المسجد الأقصى - واحة عين صالح - كنيسة المهد",
+     "options": [
+      "الكعبة المشرفة",
+      "المسجد الأقصى",
+      "واحة عين صالح",
+      "كنيسة المهد"
+     ],
+     "answer": 2,
+     "why": "واحة عين صالح ظاهرة تضاريسية والباقي أماكن مقدسة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "نشأت الحضارة المصرية في الجناح:",
+     "options": [
+      "الآسيوي",
+      "الإفريقي",
+      "الأوروبي",
+      "لا شيء مما سبق"
+     ],
+     "answer": 1,
+     "why": "مصر في الجناح الإفريقي بينما العراق واليمن في الجناح الآسيوي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "نشأت حضارة العراق وحضارة اليمن في الجناح:",
+     "options": [
+      "الإفريقي",
+      "الآسيوي",
+      "الأوروبي",
+      "الأمريكي"
+     ],
+     "answer": 1,
+     "why": "العراق واليمن في الجناح الآسيوي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "من أسباب الأهمية الدينية للوطن العربي:",
+     "options": [
+      "وجود الأماكن المقدسة",
+      "كثرة الصحاري",
+      "وجود المضايق",
+      "كثرة السهول"
+     ],
+     "answer": 0,
+     "why": "فيه الكعبة والمسجد الأقصى وكنيسة المهد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "أهم نتائج اتساع مساحة الوطن العربي وتنوع موارده:",
+     "options": [
+      "قلة الموارد",
+      "تنوع الأنشطة الاقتصادية",
+      "قلة السكان فقط",
+      "ندرة المياه"
+     ],
+     "answer": 1,
+     "why": "اتساع المساحة يؤدي إلى تنوع الموارد والأنشطة الاقتصادية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "سلاسل جبال البحر الأحمر نشأت نتيجة حركات:",
+     "options": [
+      "التوائية",
+      "انكسارية",
+      "بركانية فقط",
+      "تعرية هوائية"
+     ],
+     "answer": 1,
+     "why": "جبال البحر الأحمر جبال انكسارية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "جبال زاجروس وأطلس من الجبال:",
+     "options": [
+      "الانكسارية",
+      "الالتوائية",
+      "البركانية",
+      "الرملية"
+     ],
+     "answer": 1,
+     "why": "جبال زاجروس وأطلس وعمان جبال التوائية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "أعلى قمة جبلية في الوطن العربي (كما في الكتاب المدرسي):",
+     "options": [
+      "جبل شايب البنات",
+      "جبل توبقال",
+      "جبل سانت كاترين",
+      "جبل الشيخ"
+     ],
+     "answer": 1,
+     "why": "جبل توبقال في المغرب، وشايب البنات في مصر. العبارة في الكتاب خطأ ويحتاج تصويب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "أكبر هضاب الوطن العربي مساحةً:",
+     "options": [
+      "هضبة نجد",
+      "هضبة حضرموت",
+      "هضبة إفريقيا الشمالية",
+      "هضبة بادية الشام"
+     ],
+     "answer": 2,
+     "why": "هضبة إفريقيا الشمالية تمتد من البحر الأحمر للمحيط الأطلسي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "هضبة نجد تقع في:",
+     "options": [
+      "وسط إفريقيا",
+      "وسط شبه الجزيرة العربية",
+      "جنوب شبه الجزيرة العربية",
+      "شمال الجزيرة العربية"
+     ],
+     "answer": 1,
+     "why": "تمتد في وسط شبه الجزيرة العربية (الجناح الآسيوي).",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "هضبة حضرموت تقع في:",
+     "options": [
+      "شمال شبه الجزيرة",
+      "وسط شبه الجزيرة",
+      "جنوب شبه الجزيرة العربية",
+      "شمال إفريقيا"
+     ],
+     "answer": 2,
+     "why": "هضبة حضرموت في جنوب شبه الجزيرة العربية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "من الهضاب التي تمتد في شمال شبه الجزيرة العربية:",
+     "options": [
+      "هضبة نجد",
+      "هضبة بادية الشام",
+      "هضبة حضرموت",
+      "هضبة إفريقيا الشمالية"
+     ],
+     "answer": 1,
+     "why": "بادية الشام تمتد في شمال الجزيرة العربية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "أرض منخفضة وسط الصحراء تُزرع بالمياه الجوفية تسمى:",
+     "options": [
+      "الكثيب الرملي",
+      "الواحة",
+      "الوادي الجاف",
+      "السهل الفيضي"
+     ],
+     "answer": 1,
+     "why": "هذا تعريف الواحة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "واحة عين صالح توجد في:",
+     "options": [
+      "مصر",
+      "الجزائر",
+      "ليبيا",
+      "السعودية"
+     ],
+     "answer": 1,
+     "why": "واحة عين صالح في الجزائر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "من أشهر الأودية الجافة في مصر:",
+     "options": [
+      "وادي العاقي",
+      "وادي الدواسر",
+      "وادي الجمال",
+      "وادي الرمة"
+     ],
+     "answer": 2,
+     "why": "وادي الجمال من الأودية الجافة في مصر (وهناك أيضًا وادي العلاقي).",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "تجمعات من الرمال الخفيفة تكونت بفعل الرياح تسمى:",
+     "options": [
+      "الواحات",
+      "الكثبان الرملية",
+      "السهول الفيضية",
+      "الأودية"
+     ],
+     "answer": 1,
+     "why": "الكثبان الرملية نتيجة التعرية الهوائية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "أفضل السهول لقيام النشاط الزراعي:",
+     "options": [
+      "السهول الصحراوية",
+      "السهول الفيضية",
+      "السهول الجبلية",
+      "الكثبان"
+     ],
+     "answer": 1,
+     "why": "لأن تربتها خصبة بفعل رواسب الأنهار.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "السهول التي تتميز بندرة الغطاء النباتي الطبيعي:",
+     "options": [
+      "الفيضية",
+      "الساحلية",
+      "الصحراوية",
+      "الواحات"
+     ],
+     "answer": 2,
+     "why": "السهول الصحراوية قليلة المطر فينعدم النبات.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "التعرية المائية تحدث بفعل:",
+     "options": [
+      "الرياح",
+      "المياه",
+      "الجليد فقط",
+      "الزلازل"
+     ],
+     "answer": 1,
+     "why": "التعرية المائية هي نحت الصخور ونقلها بواسطة المياه.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "مناخ إقليم البحر المتوسط:",
+     "options": [
+      "حار جاف طوال العام",
+      "حار جاف صيفًا دافئ ممطر شتاءً",
+      "ممطر صيفًا جاف شتاءً",
+      "بارد طوال العام"
+     ],
+     "answer": 1,
+     "why": "مطره شتوي وصيفه حار وجاف.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "إقليم المناخ الذي تسقط أمطاره صيفًا ويجف شتاءً:",
+     "options": [
+      "البحر المتوسط",
+      "الصحراوي الحار",
+      "المداري",
+      "الجبلي"
+     ],
+     "answer": 2,
+     "why": "الإقليم المداري تسقط أمطاره صيفًا.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "يُربى الأغنام والماعز على حشائش:",
+     "options": [
+      "السافانا",
+      "الاستبس",
+      "الغابات المعتدلة",
+      "الأعشاب الصحراوية"
+     ],
+     "answer": 1,
+     "why": "حشائش الاستبس في شمال الوطن العربي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "حشائش السافانا تسمى حديقة حيوان طبيعية لأنها:",
+     "options": [
+      "قليلة النبات",
+      "يعيش عليها حيوانات برية متنوعة",
+      "في الصحراء",
+      "في القطب"
+     ],
+     "answer": 1,
+     "why": "تعيش عليها الزرافة والأسد والفيل وغيرها.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "الصمغ العربي يُستخرج من أشجار:",
+     "options": [
+      "الأرز",
+      "الأكاسيا",
+      "الزيتون",
+      "النخيل"
+     ],
+     "answer": 1,
+     "why": "الصمغ العربي يُستخرج من الأكاسيا (الطلح) وليس الأرز.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "كلما ارتفعنا 150 مترًا عن سطح البحر:",
+     "options": [
+      "ترتفع الحرارة درجة",
+      "تنخفض الحرارة درجة مئوية",
+      "لا تتغير",
+      "ترتفع درجتين"
+     ],
+     "answer": 1,
+     "why": "كل 150 م ارتفاعًا تنخفض الحرارة درجة مئوية واحدة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "تغطي الثلوج قمم جبال لبنان بسبب:",
+     "options": [
+      "قربها من خط الاستواء",
+      "ارتفاعها الشديد",
+      "قلة المطر",
+      "الصحراء"
+     ],
+     "answer": 1,
+     "why": "الارتفاع يقلل درجة الحرارة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "أشد موجات الجفاف التي عانتها دولة عربية كانت في:",
+     "options": [
+      "مصر",
+      "الصومال",
+      "المغرب",
+      "قطر"
+     ],
+     "answer": 1,
+     "why": "عانت الصومال من أشرس موجات الجفاف.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "إحدى طرق مواجهة مشكلة الجفاف:",
+     "options": [
+      "قطع الأشجار",
+      "إنشاء السدود والمخرات",
+      "التوسع العمراني",
+      "زيادة التلوث"
+     ],
+     "answer": 1,
+     "why": "إنشاء السدود والمخرات وتطوير شبكات الري تحفظ المياه.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "مبادرة مصر لزراعة 100 مليون شجرة مثمرة تهدف إلى:",
+     "options": [
+      "زيادة المساحات الخضراء ومواجهة التغير المناخي",
+      "زيادة التصحر",
+      "تقليل المياه",
+      "هدم الغابات"
+     ],
+     "answer": 0,
+     "why": "لزيادة المساحات الخضراء ومواجهة التغير المناخي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "مدينة نيوم الخضراء تقع في:",
+     "options": [
+      "مصر",
+      "الإمارات",
+      "السعودية",
+      "قطر"
+     ],
+     "answer": 2,
+     "why": "نيوم مشروع سعودي أخضر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "من أسباب تلوث الهواء:",
+     "options": [
+      "عوادم السيارات ودخان المصانع",
+      "زراعة الأشجار",
+      "الطاقة الشمسية",
+      "ترشيد المياه"
+     ],
+     "answer": 0,
+     "why": "العوادم والمصانع وحرق المخلفات.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+     "q": "أي مما يلي يقع في الجناح الإفريقي للوطن العربي؟",
+     "options": [
+      "العراق",
+      "عمان",
+      "جيبوتي",
+      "قطر"
+     ],
+     "answer": 2,
+     "why": "جيبوتي دولة عربية في الجناح الإفريقي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أكثر الحرف انتشارًا في شبه الجزيرة العربية قبل الإسلام:",
+     "options": [
+      "الصناعة",
+      "الرعي",
+      "الزراعة",
+      "الصيد"
+     ],
+     "answer": 1,
+     "why": "الرعي أكثر الحرف انتشارًا لأن أغلب الأرض صحراوية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "النظام السائد في شبه الجزيرة العربية قبل الإسلام:",
+     "options": [
+      "الملكي",
+      "القبلي",
+      "الجمهوري",
+      "البرلماني"
+     ],
+     "answer": 1,
+     "why": "النظام القبلي، لكل قبيلة شيخ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "من أشهر القبائل العربية قبل الإسلام:",
+     "options": [
+      "قريش",
+      "الأنصار",
+      "الأمويون",
+      "العباسيون"
+     ],
+     "answer": 0,
+     "why": "قريش من أشهر القبائل.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "سوق اشتهر بتنافس الشعراء قبل الإسلام:",
+     "options": [
+      "سوق المدينة",
+      "سوق مكة",
+      "سوق عكاظ",
+      "سوق الأصنام"
+     ],
+     "answer": 2,
+     "why": "سوق عكاظ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "من العادات الحسنة للعرب قبل الإسلام:",
+     "options": [
+      "شرب الخمر",
+      "وأد البنات",
+      "الكرم والوفاء بالعهد",
+      "لعب الميسر"
+     ],
+     "answer": 2,
+     "why": "الكرم والصبر والوفاء بالعهد عادات حسنة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "من العادات السيئة للعرب قبل الإسلام:",
+     "options": [
+      "الصبر",
+      "الوفاء بالعهد",
+      "وأد البنات",
+      "الكرم"
+     ],
+     "answer": 2,
+     "why": "وأد البنات وشرب الخمر ولعب الميسر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "سُمّي عام ميلاد النبي ﷺ عام الفيل لأن:",
+     "options": [
+      "كثرت الفيلة",
+      "هاجم أبرهة الكعبة بالفيلة وهزمه الله",
+      "وُلد فيه فيل",
+      "انتشر الفيل في مكة"
+     ],
+     "answer": 1,
+     "why": "أراد أبرهة هدم الكعبة بجيش معه الفيلة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "وُلد النبي محمد ﷺ في:",
+     "options": [
+      "المدينة",
+      "مكة",
+      "الطائف",
+      "الحبشة"
+     ],
+     "answer": 1,
+     "why": "وُلد في مكة عام 570م.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "تولى رعاية النبي ﷺ بعد وفاة أمه:",
+     "options": [
+      "عمه أبو طالب",
+      "جده عبد المطلب",
+      "أبو بكر",
+      "حليمة"
+     ],
+     "answer": 1,
+     "why": "كفله جده عبد المطلب ثم عمه أبو طالب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أرضعت النبي ﷺ:",
+     "options": [
+      "آمنة بنت وهب",
+      "حليمة السعدية",
+      "خديجة",
+      "فاطمة"
+     ],
+     "answer": 1,
+     "why": "حليمة السعدية في ديار بني سعد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "الذي أخبر النبي ﷺ أنه نبي هذه الأمة:",
+     "options": [
+      "أبو طالب",
+      "ورقة بن نوفل",
+      "أبو بكر",
+      "عبد المطلب"
+     ],
+     "answer": 1,
+     "why": "ورقة بن نوفل ابن عم السيدة خديجة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "نزل الوحي على النبي ﷺ في غار:",
+     "options": [
+      "ثور",
+      "حراء",
+      "أحد",
+      "النور"
+     ],
+     "answer": 1,
+     "why": "غار حراء.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "اختبأ النبي ﷺ وأبو بكر أثناء الهجرة في غار:",
+     "options": [
+      "حراء",
+      "ثور",
+      "أحد",
+      "الخندق"
+     ],
+     "answer": 1,
+     "why": "غار ثور ثلاثة أيام.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "اجتمع زعماء قريش للتآمر على قتل النبي ﷺ في:",
+     "options": [
+      "دار الأرقم",
+      "دار الندوة",
+      "الكعبة",
+      "دار أبي بكر"
+     ],
+     "answer": 1,
+     "why": "دار الندوة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أول هجرة للمسلمين كانت إلى:",
+     "options": [
+      "المدينة",
+      "الحبشة",
+      "الطائف",
+      "اليمن"
+     ],
+     "answer": 1,
+     "why": "هاجروا إلى الحبشة لأن ملكها عادل.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "دار الأرقم بن أبي الأرقم كانت مقرًا:",
+     "options": [
+      "للتجارة",
+      "لاجتماع المسلمين سرًا",
+      "لقريش",
+      "للسوق"
+     ],
+     "answer": 1,
+     "why": "كان النبي يجتمع فيها بالمسلمين سرًا في الدعوة السرية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أول أعمال النبي ﷺ بعد وصوله إلى المدينة:",
+     "options": [
+      "الغزوات",
+      "بناء المسجد",
+      "فتح مكة",
+      "جمع القرآن"
+     ],
+     "answer": 1,
+     "why": "بناء المسجد النبوي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "المؤاخاة كانت بين:",
+     "options": [
+      "قريش واليهود",
+      "المهاجرين والأنصار",
+      "الأوس والخزرج فقط",
+      "المسلمين والروم"
+     ],
+     "answer": 1,
+     "why": "آخى النبي ﷺ بين المهاجرين والأنصار.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "الغزوة التي انتصر فيها المسلمون دون قتال:",
+     "options": [
+      "بدر",
+      "أحد",
+      "الخندق",
+      "حنين"
+     ],
+     "answer": 2,
+     "why": "الخندق: ردّ الله الأحزاب بالريح.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "الذي اقترح حفر الخندق حول المدينة:",
+     "options": [
+      "عمر بن الخطاب",
+      "سلمان الفارسي",
+      "علي بن أبي طالب",
+      "خالد بن الوليد"
+     ],
+     "answer": 1,
+     "why": "سلمان الفارسي رضي الله عنه.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "فتح مكة كان في السنة:",
+     "options": [
+      "6هـ",
+      "8هـ",
+      "10هـ",
+      "2هـ"
+     ],
+     "answer": 1,
+     "why": "في 8هـ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أول خليفة للمسلمين:",
+     "options": [
+      "عمر",
+      "أبو بكر الصديق",
+      "عثمان",
+      "علي"
+     ],
+     "answer": 1,
+     "why": "أبو بكر الصديق.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "الخليفة الذي أمر بجمع القرآن الكريم:",
+     "options": [
+      "أبو بكر الصديق",
+      "عثمان بن عفان",
+      "عمر بن الخطاب",
+      "علي"
+     ],
+     "answer": 0,
+     "why": "أمر أبو بكر بجمعه وكلّف زيد بن ثابت.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "الصحابي الذي قام بجمع القرآن:",
+     "options": [
+      "زيد بن ثابت",
+      "ابن مسعود",
+      "أبو هريرة",
+      "معاذ بن جبل"
+     ],
+     "answer": 0,
+     "why": "زيد بن ثابت.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "الخليفة الذي نسخ القرآن في مصحف واحد ووزعه:",
+     "options": [
+      "عمر",
+      "عثمان بن عفان",
+      "علي",
+      "أبو بكر"
+     ],
+     "answer": 1,
+     "why": "عثمان بن عفان لتوحيد القراءة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "تم القضاء على المرتدين في حروب:",
+     "options": [
+      "الفتح",
+      "الردة",
+      "الخندق",
+      "اليرموك"
+     ],
+     "answer": 1,
+     "why": "حروب الردة في عهد أبي بكر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "لُقّب عمر بن الخطاب بـ:",
+     "options": [
+      "الصديق",
+      "الفاروق",
+      "ذي النورين",
+      "أبي تراب"
+     ],
+     "answer": 1,
+     "why": "الفاروق لأنه فرّق بين الحق والباطل.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أنشأ الدواوين في الدولة الإسلامية:",
+     "options": [
+      "أبو بكر",
+      "عمر بن الخطاب",
+      "عثمان",
+      "معاوية"
+     ],
+     "answer": 1,
+     "why": "عمر بن الخطاب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أنشئ الأسطول البحري الإسلامي في عهد الخليفة:",
+     "options": [
+      "عمر بن الخطاب",
+      "عثمان بن عفان",
+      "علي بن أبي طالب",
+      "أبو بكر الصديق"
+     ],
+     "answer": 1,
+     "why": "لحماية السواحل من هجمات الروم.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "استشهد عمر بن الخطاب على يد:",
+     "options": [
+      "أبو لؤلؤة المجوسي",
+      "عبد الله بن سبأ",
+      "ابن ملجم",
+      "خالد"
+     ],
+     "answer": 0,
+     "why": "أبو لؤلؤة المجوسي.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "نقل علي بن أبي طالب مقر الخلافة من المدينة إلى:",
+     "options": [
+      "دمشق",
+      "الكوفة",
+      "القيروان",
+      "بغداد"
+     ],
+     "answer": 1,
+     "why": "إلى الكوفة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "شارك علي بن أبي طالب في كل الغزوات ما عدا غزوة:",
+     "options": [
+      "بدر",
+      "أحد",
+      "تبوك",
+      "الخندق"
+     ],
+     "answer": 2,
+     "why": "تخلف عن تبوك بأمر النبي ﷺ.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أسلم عثمان بن عفان على يد:",
+     "options": [
+      "عمر",
+      "أبو بكر الصديق",
+      "النبي ﷺ",
+      "علي"
+     ],
+     "answer": 1,
+     "why": "أسلم على يد أبي بكر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أول خلفاء الدولة الأموية:",
+     "options": [
+      "عبد الملك بن مروان",
+      "معاوية بن أبي سفيان",
+      "الوليد بن عبد الملك",
+      "أبو جعفر المنصور"
+     ],
+     "answer": 1,
+     "why": "معاوية بن أبي سفيان.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أسس ديوان الخاتم:",
+     "options": [
+      "عبد الملك بن مروان",
+      "معاوية بن أبي سفيان",
+      "هارون الرشيد",
+      "الوليد"
+     ],
+     "answer": 1,
+     "why": "لحماية رسائل الدولة من التزوير.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "سكّ أول عملة إسلامية خالصة:",
+     "options": [
+      "معاوية",
+      "عبد الملك بن مروان",
+      "المنصور",
+      "الرشيد"
+     ],
+     "answer": 1,
+     "why": "وقام بتعريب الدواوين وتنقيط المصحف.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "بُني المسجد الأموي في دمشق في عهد:",
+     "options": [
+      "معاوية",
+      "عبد الملك",
+      "الوليد بن عبد الملك",
+      "هارون الرشيد"
+     ],
+     "answer": 2,
+     "why": "الوليد بن عبد الملك.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "المؤسس الحقيقي للدولة العباسية:",
+     "options": [
+      "أبو العباس عبد الله",
+      "أبو جعفر المنصور",
+      "هارون الرشيد",
+      "المأمون"
+     ],
+     "answer": 1,
+     "why": "أبو جعفر المنصور وهو من بنى بغداد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "أزهى عصور الدولة العباسية في عهد:",
+     "options": [
+      "أبو العباس",
+      "هارون الرشيد",
+      "المنصور",
+      "المعتصم"
+     ],
+     "answer": 1,
+     "why": "ازدهر العلم والعمران في عهد هارون الرشيد.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+     "q": "القيروان مدينة أنشئت لنشر الإسلام في:",
+     "options": [
+      "الشام",
+      "شمال إفريقيا",
+      "العراق",
+      "الأندلس"
+     ],
+     "answer": 1,
+     "why": "في شمال إفريقيا.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "أول دولة عربية في إنتاج القطن طويل التيلة:",
+     "options": [
+      "السودان",
+      "مصر",
+      "العراق",
+      "سوريا"
+     ],
+     "answer": 1,
+     "why": "مصر.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "من المقومات الطبيعية للزراعة:",
+     "options": [
+      "الأيدي العاملة المدربة",
+      "رأس المال",
+      "التربة الخصبة",
+      "الأسواق"
+     ],
+     "answer": 2,
+     "why": "التربة والمناخ والمياه مقومات طبيعية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "من المقومات البشرية للزراعة:",
+     "options": [
+      "التربة الخصبة",
+      "المياه",
+      "الأيدي العاملة المدربة",
+      "المناخ"
+     ],
+     "answer": 2,
+     "why": "الأيدي العاملة ورأس المال والأسواق ووسائل النقل بشرية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "نقص العمالة المدربة من المشكلات:",
+     "options": [
+      "الطبيعية",
+      "البشرية",
+      "المناخية",
+      "الجغرافية"
+     ],
+     "answer": 1,
+     "why": "مشكلة بشرية وليست طبيعية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "الزحف العمراني والتلوث من مشكلات الزراعة:",
+     "options": [
+      "الطبيعية",
+      "البشرية",
+      "المناخية",
+      "المائية"
+     ],
+     "answer": 1,
+     "why": "مشكلات بشرية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "أولى الدول العربية في تربية الجاموس:",
+     "options": [
+      "مصر",
+      "السودان",
+      "العراق",
+      "السعودية"
+     ],
+     "answer": 0,
+     "why": "مصر لتوفر البيئة الزراعية على ضفاف النيل.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "أكثر الدول العربية تربية للأبقار:",
+     "options": [
+      "مصر",
+      "السودان",
+      "الصومال",
+      "قطر"
+     ],
+     "answer": 1,
+     "why": "السودان لوفرة المراعي الطبيعية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "المراعي الطبيعية المعتدلة تسمى:",
+     "options": [
+      "السافانا",
+      "الاستبس",
+      "الغابات",
+      "الصحراء"
+     ],
+     "answer": 1,
+     "why": "والحارة تسمى السافانا.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "أماكن تربى فيها الأسماك بطريقة حديثة ومنظمة:",
+     "options": [
+      "المصايد السمكية",
+      "المزارع السمكية",
+      "المراعي",
+      "الواحات"
+     ],
+     "answer": 1,
+     "why": "هذا تعريف المزارع السمكية.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "أولى الدول العربية إنتاجًا للنحاس:",
+     "options": [
+      "عمان والمغرب",
+      "السودان",
+      "مصر",
+      "ليبيا"
+     ],
+     "answer": 0,
+     "why": "سلطنة عمان والمغرب.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "من مصادر الطاقة المتجددة:",
+     "options": [
+      "البترول",
+      "الغاز الطبيعي",
+      "الطاقة الشمسية",
+      "الفحم"
+     ],
+     "answer": 2,
+     "why": "الشمس والرياح والمياه متجددة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "من مصادر الطاقة غير المتجددة:",
+     "options": [
+      "الرياح",
+      "الطاقة الشمسية",
+      "البترول",
+      "المياه"
+     ],
+     "answer": 2,
+     "why": "البترول والغاز والفحم غير متجددة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "السياحة الدينية مثل زيارة:",
+     "options": [
+      "الأهرامات",
+      "المسجد الحرام والمسجد الأقصى",
+      "الشواطئ",
+      "المتاحف"
+     ],
+     "answer": 1,
+     "why": "الأماكن المقدسة.",
+     "src": "solved"
+    },
+    {
+     "unit": "تقييمات الوزارة - الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+     "q": "من مقومات السياحة البشرية:",
+     "options": [
+      "المناخ المعتدل",
+      "الموقع المتميز",
+      "تنوع الآثار وحسن الضيافة",
+      "التنوع الطبيعي"
+     ],
+     "answer": 2,
+     "why": "الآثار والضيافة والفنادق والأمن بشرية.",
+     "src": "solved"
     }
    ]
   },
