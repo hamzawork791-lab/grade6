@@ -1,48 +1,492 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مذاكرة الصف السادس الابتدائي</title>
-<style>body{font-family:system-ui,Tahoma,sans-serif;margin:0;background:#f4f6fb;color:#222}header{background:#2b59c3;color:#fff;padding:14px 16px}h1{margin:0;font-size:20px}main{max-width:760px;margin:auto;padding:12px}
-nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}button{font:inherit;border:0;border-radius:8px;padding:8px 12px;background:#dfe6fa;cursor:pointer}button.on,button.pri{background:#2b59c3;color:#fff}
-.card{background:#fff;border-radius:10px;padding:12px;margin:8px 0;box-shadow:0 1px 3px #0002}.opt{display:block;width:100%;text-align:right;margin:4px 0}.ok{background:#bfe8c8}.bad{background:#f3b9b9}
-input,select{font:inherit;padding:8px;border-radius:8px;border:1px solid #bbb}small{color:#666}.ltr{direction:ltr;text-align:left}select#u{max-width:100%;margin-bottom:8px}#chat .m{margin:6px 0;white-space:pre-wrap}</style></head><body>
-<header><h1>📚 مذاكرة الصف السادس الابتدائي</h1><small style="color:#dde">الترم الأول - المحتوى مبني على كتب الوزارة، راجع المذكرات مع الكتاب</small></header><main>
-<nav id="subs"></nav><nav><button data-t="notes" class="on">مذكرات</button><button data-t="exam">نموذج امتحان</button><button data-t="bot">اسأل البوت</button><button data-t="remind">تنبيهات المذاكرة</button><button data-t="scores">نتايجي</button></nav><div id="v"></div></main>
-<script>
-let C,sub,tab='notes',unit='';const $=s=>document.querySelector(s),v=$('#v');
-fetch('/api/content').then(r=>r.json()).then(c=>{C=c;sub=c.subjects[0].id;const [hs,ht]=location.hash.slice(1).split('/');if(C.subjects.some(s=>s.id===hs))sub=hs;if(['notes','exam','bot','remind','scores'].includes(ht))tab=ht;draw()});
-function units(S,list){const us=[...new Set(list.map(x=>x.unit).filter(Boolean))];if(unit&&!us.includes(unit))unit='';return us.length?`<select id="u"><option value="">كل الوحدات</option>${us.map(u=>`<option ${u===unit?'selected':''}>${esc(u)}</option>`).join('')}</select>`:''}
-const D=S=>S.dir==='ltr'?' ltr':'';
-function draw(){$('#subs').innerHTML=C.subjects.map(s=>`<button class="${s.id===sub?'pri':''}" data-s="${s.id}">${s.name}</button>`).join('');
- document.querySelectorAll('[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
- const S=C.subjects.find(s=>s.id===sub);({notes,exam,bot,remind,scores})[tab](S)}
-$('#subs').onclick=e=>{if(e.target.dataset.s){sub=e.target.dataset.s;unit='';draw()}};
-document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;draw()});
-const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function notes(S){const L=S.notes.filter(n=>!unit||n.unit===unit);let last,o='';for(const n of L){if(n.unit!==last){last=n.unit;o+=`<h3>${esc(n.unit||'')}</h3>`}o+=`<div class="card${D(S)}"><b>${esc(n.title)}</b><p style="white-space:pre-wrap">${esc(n.body)}</p>${n.source?`<small>${esc(n.source)}</small>`:''}</div>`}
- v.innerHTML=units(S,S.notes)+o;$('#u').onchange=e=>{unit=e.target.value;notes(S)}}
-function exam(S){const pool=S.questions.filter(q=>!unit||q.unit===unit);const qs=[...pool].sort(()=>Math.random()-.5).slice(0,10);let score=0,done=0;
- v.innerHTML=(units(S,S.questions)||'')+'<button class="pri" id="nx">نموذج جديد</button>'+qs.map((q,i)=>`<div class="card${D(S)}"><b>${i+1}. ${esc(q.q)}</b>${q.draft?' <small>(سؤال مولّد، راجعه)</small>':''}${q.options.map((o,j)=>`<button class="opt" data-i="${i}" data-j="${j}">${esc(o)}</button>`).join('')}<small id="w${i}"></small></div>`).join('')+'<div class="card" id="sc"></div>';
- $('#u').onchange=e=>{unit=e.target.value;exam(S)};$('#nx').onclick=()=>exam(S);
-                 v.onclick=e=>{const b=e.target.closest('.opt');if(!b||b.parentNode.dataset.d)return;const i=+b.dataset.i,j=+b.dataset.j,q=qs[i];b.parentNode.dataset.d=1;done++;
-  if(j===q.answer){score++;b.classList.add('ok')}else{b.classList.add('bad');b.parentNode.querySelectorAll('.opt')[q.answer].classList.add('ok')}
-  $('#w'+i).textContent=q.why;$('#sc').textContent=`النتيجة: ${score} من ${done} (من ${qs.length})`;if(done===qs.length)sendScore(S.id,score,qs.length)}}
-function sendScore(subject,score,total){let n=localStorage.nick;if(!n){n=(prompt('اكتب اسمك الأول أو اسم مستعار لتسجيل نتيجتك (مش لازم اسمك الحقيقي)')||'').trim().slice(0,20);if(!n)return;localStorage.nick=n}
- fetch('/api/score',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nick:n,subject,score,total})}).catch(()=>{})}
-const SN=id=>(C.subjects.find(s=>s.id===id)||{}).name||id;
-async function scores(){v.innerHTML='<div class="card">جاري التحميل...</div>';const n=localStorage.nick||'';
- try{const j=await(await fetch('/api/scores?nick='+encodeURIComponent(n))).json();
-  if(!j.enabled){v.innerHTML='<div class="card">حفظ النتائج مش متاح حاليا.</div>';return}
-  v.innerHTML=`<div class="card"><b>اسمك: ${esc(n||'لسه ماسجلتش')}</b> ${n?'<button id="rn">تغيير الاسم</button>':''}</div>`+
-  `<div class="card"><b>آخر نتايجك</b>${j.mine.length?j.mine.map(x=>`<p>${esc(SN(x.subject))}: ${x.score} من ${x.total}</p>`).join(''):'<p><small>حل نموذج امتحان لحد آخره وهتتسجل نتيجتك.</small></p>'}</div>`+
-  `<div class="card"><b>أعلى 10</b>${j.top.length?j.top.map((x,i)=>`<p>${i+1}. ${esc(x.nick)} - ${x.score} إجابة صح من ${x.total}</p>`).join(''):'<p><small>لسه مفيش نتايج.</small></p>'}</div>`;
-  const b=$('#rn');if(b)b.onclick=()=>{localStorage.removeItem('nick');scores()}}catch{v.innerHTML='<div class="card">حصلت مشكلة في التحميل.</div>'}}
-function bot(S){v.innerHTML=`<div class="card"><div id="chat"></div><input id="q" placeholder="اسأل في ${S.name}" style="width:70%"> <button class="pri" id="go">اسأل</button></div>`;
- const add=(t)=>{$('#chat').insertAdjacentHTML('beforeend',`<div class="m">${esc(t)}</div>`)};
- $('#go').onclick=async()=>{const q=$('#q').value.trim();if(!q)return;add('🧒 '+q);$('#q').value='';
-  try{const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q,subject:sub})});const j=await r.json();add('🤖 '+j.answer)}catch{add('🤖 حصلت مشكلة في الاتصال')}}}
-function remind(){const saved=JSON.parse(localStorage.rem||'[]');
- v.innerHTML=`<div class="card"><p>اختار وقت المذاكرة وهيجيلك تنبيه على المتصفح كل يوم. التنبيه بيشتغل والصفحة مفتوحة أو متثبتة في المتصفح.</p><input type="time" id="t"> <select id="m">${C.subjects.map(s=>`<option>${s.name}</option>`).join('')}</select> <button class="pri" id="a">إضافة</button><div id="l"></div></div>`;
- const show=()=>{$('#l').innerHTML=(JSON.parse(localStorage.rem||'[]')).map((r,i)=>`<p>${r.t} - ${esc(r.m)} <button data-d="${i}">حذف</button></p>`).join('')};show();
- $('#a').onclick=async()=>{if(!$('#t').value)return;if('Notification'in window)await Notification.requestPermission();const l=JSON.parse(localStorage.rem||'[]');l.push({t:$('#t').value,m:$('#m').value});localStorage.rem=JSON.stringify(l);show()};
- $('#l').onclick=e=>{if(e.target.dataset.d){const l=JSON.parse(localStorage.rem||'[]');l.splice(+e.target.dataset.d,1);localStorage.rem=JSON.stringify(l);show()}}}
-let last='';setInterval(()=>{const n=new Date(),hm=n.toTimeString().slice(0,5);if(hm===last)return;last=hm;
- (JSON.parse(localStorage.rem||'[]')).filter(r=>r.t===hm).forEach(r=>{if(Notification.permission==='granted')new Notification('وقت المذاكرة 📚',{body:'مادة '+r.m})})},15000);
-</script></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>مذاكرة الصف السادس الابتدائي</title>
+  <meta name="description" content="منصة مذاكرة الصف السادس الابتدائي (الترم الأول): مذكرات مبسطة، نماذج امتحانات، بوت للمساعدة، وتنبيهات مذاكرة لجميع المواد السبع.">
+  <meta name="theme-color" content="#2b59c3">
+  <meta property="og:title" content="مذاكرة الصف السادس الابتدائي">
+  <meta property="og:description" content="مذكرات مبسطة ونماذج امتحانات وتنبيهات مذاكرة لجميع مواد الصف السادس الابتدائي — الترم الأول.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_EG">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" sizes="any" href="/favicon.ico">
+  <style>
+    :root{
+      --pri:#2b59c3;
+      --pri-d:#2148a3;
+      --soft:#dfe6fa;
+      --soft-h:#cfd9f7;
+      --bg:#f4f6fb;
+      --card:#fff;
+      --text:#1f2937;
+      --muted:#4b5563;
+      --border:#cbd5e1;
+      --ok-bg:#d1f2d9;
+      --ok-tx:#0f5132;
+      --ok-bd:#75b798;
+      --bad-bg:#f8d7da;
+      --bad-tx:#842029;
+      --bad-bd:#ea868f;
+      --warn-bg:#fff4d6;
+      --warn-tx:#6b4600;
+    }
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Tahoma,sans-serif;margin:0;background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;line-height:1.6}
+    .wrap{max-width:920px;margin:0 auto;padding:0 16px;width:100%}
+    header{background:var(--pri);color:#fff;padding:16px 0;box-shadow:0 2px 6px rgba(15,23,42,.12)}
+    header h1{margin:0;font-size:21px;line-height:1.35}
+    header small{display:block;color:#e6ecff;margin-top:4px;font-size:13px}
+    main.wrap{flex:1;padding:16px 16px 28px}
+    nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+    button{font:inherit;font-size:14px;border:1px solid transparent;border-radius:9px;padding:8px 13px;background:var(--soft);color:#1e3a8a;cursor:pointer;transition:background .15s,border-color .15s}
+    button:hover:not(:disabled){background:var(--soft-h)}
+    button:disabled{cursor:not-allowed;opacity:.7}
+    button.on,button.pri{background:var(--pri);color:#fff}
+    button.on:hover:not(:disabled),button.pri:hover:not(:disabled){background:var(--pri-d)}
+    button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #93b4ff;outline-offset:2px}
+    .tabs{border-bottom:1px solid #dbe2f0;padding-bottom:10px;margin-bottom:14px}
+    .tabs button{background:#e9eefb;color:#233876}
+    .tabs button.on{background:var(--pri);color:#fff}
+    .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+    select,input{font:inherit;font-size:14px;padding:9px 12px;border-radius:9px;border:1px solid var(--border);background:#fff;color:var(--text);min-height:40px}
+    select{max-width:100%;padding-inline-end:28px;cursor:pointer}
+    select#u{flex:0 1 380px;max-width:100%}
+    .unit-title{margin:20px 0 8px;font-size:18px;color:#1e3a8a;border-bottom:2px solid #dbe2f0;padding-bottom:4px}
+    .unit-title:first-of-type{margin-top:6px}
+    .card{background:var(--card);border-radius:12px;padding:14px 16px;margin:10px 0;box-shadow:0 1px 4px rgba(15,23,42,.08);border:1px solid #e5eaf4}
+    .card h3{margin:0 0 8px;font-size:16px;line-height:1.45;color:#111827}
+    .card small{color:var(--muted);font-size:13px}
+    .note-body p{margin:0 0 8px}
+    .note-body p:last-child{margin-bottom:0}
+    .note-body .subhead{font-weight:600;color:#1f2937;margin:10px 0 4px}
+    .note-body ul{margin:4px 0 10px;padding-inline-start:20px}
+    .note-body li{margin:3px 0}
+    .note-src{display:block;margin-top:10px;padding-top:8px;border-top:1px dashed #e2e8f0;color:var(--muted);font-size:12.5px}
+    .ltr{direction:ltr;text-align:left}
+    .opts{margin-top:8px}
+    .opt{display:block;width:100%;text-align:right;margin:6px 0;padding:10px 12px;background:#f1f5fe;color:var(--text);border:1px solid #d7e0f5}
+    .ltr .opt{text-align:left;direction:ltr}
+    .opt:disabled{opacity:1;cursor:default}
+    .opt.ok,.opt.ok:disabled{background:var(--ok-bg);color:var(--ok-tx);border-color:var(--ok-bd);font-weight:600}
+    .opt.bad,.opt.bad:disabled{background:var(--bad-bg);color:var(--bad-tx);border-color:var(--bad-bd);font-weight:600}
+    .why{display:block;margin-top:8px;color:var(--muted);line-height:1.55}
+    .score-box{font-weight:700;font-size:16px;text-align:center}
+    .bot-form{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .bot-form input{flex:1 1 220px;min-width:0}
+    .rem-form{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;margin:12px 0}
+    .field{display:flex;flex-direction:column;gap:4px;flex:1 1 160px;min-width:0}
+    .field label{font-size:13px;font-weight:600;color:var(--muted)}
+    .rem-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #eef2f7}
+    .rem-item:last-child{border-bottom:0}
+    .chat{max-height:420px;overflow-y:auto;padding-bottom:4px}
+    .m{margin:8px 0;padding:10px 12px;border-radius:10px;background:#f4f6fb;white-space:pre-wrap;line-height:1.65;word-wrap:break-word}
+    .m.user{background:#e7eeff;color:#1e3a8a}
+    .msg{margin-top:8px;padding:8px 10px;border-radius:8px;font-size:13.5px}
+    .msg.err{background:var(--bad-bg);color:var(--bad-tx)}
+    .msg.ok{background:var(--ok-bg);color:var(--ok-tx)}
+    .msg.warn{background:var(--warn-bg);color:var(--warn-tx)}
+    .score-row{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #eef2f7}
+    .score-row:last-child{border-bottom:0}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    footer{border-top:1px solid #dbe2f0;background:#eef2fa;color:var(--muted);font-size:13px;padding:14px 0;text-align:center}
+    footer p{margin:0}
+    @media (max-width:520px){
+      header h1{font-size:18px}
+      .card{padding:12px}
+      button{padding:7px 11px;font-size:13.5px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>📚 مذاكرة الصف السادس الابتدائي</h1>
+      <small>الترم الأول — المحتوى مبني على كتب الوزارة، راجع المذكرات دائمًا مع الكتاب</small>
+    </div>
+  </header>
+  <main class="wrap">
+    <nav id="subs" aria-label="المواد الدراسية"></nav>
+    <nav id="tabs" class="tabs" aria-label="أقسام المذاكرة" role="tablist">
+      <button type="button" role="tab" data-t="notes" aria-selected="true" class="on">مذكرات</button>
+      <button type="button" role="tab" data-t="exam" aria-selected="false">نموذج امتحان</button>
+      <button type="button" role="tab" data-t="bot" aria-selected="false">اسأل البوت</button>
+      <button type="button" role="tab" data-t="remind" aria-selected="false">تنبيهات المذاكرة</button>
+      <button type="button" role="tab" data-t="scores" aria-selected="false">نتائجي</button>
+    </nav>
+    <div id="v" aria-live="polite"><div class="card"><p>جاري تحميل المحتوى...</p></div></div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>منصة مذاكرة الصف السادس الابتدائي — الترم الأول. راجع القوانين والنصوص مع كتاب الوزارة قبل الامتحان.</p>
+    </div>
+  </footer>
+  <script>
+    const VALID_TABS = ['notes', 'exam', 'bot', 'remind', 'scores'];
+    let C = null, sub = '', tab = 'notes', unit = '';
+    const $ = s => document.querySelector(s);
+    const v = $('#v');
+    const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const D = S => S && S.dir === 'ltr' ? ' ltr' : '';
+    const DIR = S => S && S.dir === 'ltr' ? 'ltr' : 'rtl';
+    const SN = id => ((C && C.subjects.find(s => s.id === id)) || {}).name || id;
+
+    function readRem() {
+      try {
+        const parsed = JSON.parse(localStorage.getItem('rem') || '[]');
+        return Array.isArray(parsed) ? parsed : [];
+      } catch {
+        return [];
+      }
+    }
+    function writeRem(list) {
+      try { localStorage.setItem('rem', JSON.stringify(list)); } catch {}
+    }
+
+    function applyHash() {
+      if (!C) return;
+      const [hs, ht] = location.hash.slice(1).split('/');
+      if (hs && C.subjects.some(s => s.id === hs)) sub = hs;
+      if (ht && VALID_TABS.includes(ht)) tab = ht;
+    }
+    function syncHash() {
+      const h = `#${sub}/${tab}`;
+      if (location.hash !== h) history.replaceState(null, '', h);
+    }
+
+    async function loadContent() {
+      try {
+        const r = await fetch('/api/content');
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        C = await r.json();
+        sub = C.subjects[0].id;
+        applyHash();
+        draw();
+      } catch {
+        v.innerHTML = '<div class="card"><h2>تعذّر تحميل المحتوى</h2><p>حدثت مشكلة في الاتصال بالخادم.</p><button type="button" class="pri" id="retry-load">إعادة المحاولة</button></div>';
+        const btn = $('#retry-load');
+        if (btn) btn.onclick = loadContent;
+      }
+    }
+
+    function unitsControl(list, labelText) {
+      const us = [...new Set(list.map(x => x.unit).filter(Boolean))];
+      if (unit && !us.includes(unit)) unit = '';
+      if (!us.length) return '';
+      return `<label for="u" class="sr-only">${esc(labelText)}</label><select id="u"><option value="">كل الوحدات</option>${us.map(u => `<option value="${esc(u)}" ${u === unit ? 'selected' : ''}>${esc(u)}</option>`).join('')}</select>`;
+    }
+
+    function fmtBody(text) {
+      const lines = String(text || '').replace(/\r\n/g, '\n').split('\n');
+      let out = '', inList = false;
+      const closeList = () => { if (inList) { out += '</ul>'; inList = false; } };
+      for (const raw of lines) {
+        const line = raw.trim();
+        if (!line) { closeList(); continue; }
+        if (/^[-•]\s+/.test(line)) {
+          if (!inList) { out += '<ul>'; inList = true; }
+          out += `<li>${esc(line.replace(/^[-•]\s+/, ''))}</li>`;
+        } else {
+          closeList();
+          if (line.endsWith(':') && line.length <= 70) {
+            out += `<p class="subhead">${esc(line)}</p>`;
+          } else {
+            out += `<p>${esc(line)}</p>`;
+          }
+        }
+      }
+      closeList();
+      return out || `<p>${esc(text)}</p>`;
+    }
+
+    function draw() {
+      if (!C) return;
+      v.onclick = null;
+      syncHash();
+      $('#subs').innerHTML = C.subjects.map(s => `<button type="button" class="${s.id === sub ? 'pri' : ''}" aria-pressed="${s.id === sub}" data-s="${esc(s.id)}">${esc(s.name)}</button>`).join('');
+      document.querySelectorAll('#tabs [data-t]').forEach(b => {
+        const active = b.dataset.t === tab;
+        b.classList.toggle('on', active);
+        b.setAttribute('aria-selected', String(active));
+      });
+      const S = C.subjects.find(s => s.id === sub) || C.subjects[0];
+      ({ notes, exam, bot, remind, scores })[tab](S);
+    }
+
+    $('#subs').onclick = e => {
+      const b = e.target.closest('button[data-s]');
+      if (!b) return;
+      sub = b.dataset.s;
+      unit = '';
+      draw();
+    };
+    document.querySelectorAll('#tabs [data-t]').forEach(b => {
+      b.onclick = () => {
+        tab = b.dataset.t;
+        draw();
+      };
+    });
+    window.addEventListener('hashchange', () => {
+      if (!C) return;
+      const prevSub = sub;
+      applyHash();
+      if (sub !== prevSub) unit = '';
+      draw();
+    });
+
+    function notes(S) {
+      const L = S.notes.filter(n => !unit || n.unit === unit);
+      // Group notes by unit so headings never duplicate even if items are out of order.
+      const groups = new Map();
+      for (const n of L) {
+        const key = n.unit || '';
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(n);
+      }
+      let html = '';
+      for (const [uName, items] of groups) {
+        if (uName) html += `<h2 class="unit-title${D(S)}" dir="${DIR(S)}">${esc(uName)}</h2>`;
+        for (const n of items) {
+          html += `<article class="card${D(S)}" dir="${DIR(S)}"><h3>${esc(n.title)}</h3><div class="note-body">${fmtBody(n.body)}</div>${n.source ? `<small class="note-src">${esc(n.source)}</small>` : ''}</article>`;
+        }
+      }
+      if (!html) html = '<div class="card"><p>لا توجد مذكرات متاحة في هذه الوحدة حاليًا.</p></div>';
+      const ctrl = unitsControl(S.notes, 'تصفية المذكرات حسب الوحدة');
+      v.innerHTML = (ctrl ? `<div class="toolbar">${ctrl}</div>` : '') + html;
+      const uEl = $('#u');
+      if (uEl) uEl.onchange = e => { unit = e.target.value; notes(S); };
+    }
+
+    function exam(S) {
+      const pool = S.questions.filter(q => !unit || q.unit === unit);
+      const qs = [...pool].sort(() => Math.random() - 0.5).slice(0, 10);
+      let score = 0, done = 0;
+      const ctrl = unitsControl(S.questions, 'تصفية أسئلة الامتحان حسب الوحدة');
+      const toolbar = `<div class="toolbar">${ctrl}<button type="button" class="pri" id="nx">نموذج جديد</button></div>`;
+      if (!qs.length) {
+        v.innerHTML = toolbar + '<div class="card"><p>لا توجد أسئلة متاحة في هذه الوحدة حاليًا.</p></div>';
+        const uEl = $('#u');
+        if (uEl) uEl.onchange = e => { unit = e.target.value; exam(S); };
+        $('#nx').onclick = () => exam(S);
+        return;
+      }
+      const listHtml = qs.map((q, i) => `
+        <article class="card${D(S)}" dir="${DIR(S)}" data-q="${i}">
+          <h3>${i + 1}. ${esc(q.q)}${q.draft ? ' <small>(سؤال مولّد، راجعه)</small>' : ''}</h3>
+          <div class="opts">${q.options.map((o, j) => `<button type="button" class="opt" data-i="${i}" data-j="${j}">${esc(o)}</button>`).join('')}</div>
+          <small class="why" id="w${i}"></small>
+        </article>`).join('');
+      v.innerHTML = `${toolbar}<div id="exam-list">${listHtml}</div><div class="card score-box" id="sc" aria-live="polite">اختر إجابة لكل سؤال لبدء حساب النتيجة (إجمالي الأسئلة: ${qs.length}).</div>`;
+      const uEl = $('#u');
+      if (uEl) uEl.onchange = e => { unit = e.target.value; exam(S); };
+      $('#nx').onclick = () => exam(S);
+      $('#exam-list').onclick = e => {
+        const b = e.target.closest('.opt');
+        if (!b || b.disabled) return;
+        const card = b.closest('[data-q]');
+        if (!card || card.dataset.d) return;
+        const i = +b.dataset.i, j = +b.dataset.j, q = qs[i];
+        card.dataset.d = '1';
+        done++;
+        const allOpts = card.querySelectorAll('.opt');
+        allOpts.forEach(optBtn => { optBtn.disabled = true; });
+        if (j === q.answer) {
+          score++;
+          b.classList.add('ok');
+        } else {
+          b.classList.add('bad');
+          if (allOpts[q.answer]) allOpts[q.answer].classList.add('ok');
+        }
+        $('#w' + i).textContent = q.why || '';
+        if (done < qs.length) {
+          $('#sc').textContent = `النتيجة: ${score} من ${done} (إجمالي الأسئلة: ${qs.length})`;
+        } else {
+          const pct = Math.round((score / qs.length) * 100);
+          $('#sc').textContent = `النتيجة النهائية: ${score} من ${qs.length} (${pct}%)`;
+          sendScore(S.id, score, qs.length);
+        }
+      };
+    }
+
+    function sendScore(subject, score, total) {
+      let n = '';
+      try { n = localStorage.getItem('nick') || ''; } catch {}
+      if (!n) {
+        n = (prompt('اكتب اسمك الأول أو اسمًا مستعارًا لتسجيل نتيجتك (ليس مطلوبًا اسمك الحقيقي)') || '').trim().slice(0, 20);
+        if (!n) return;
+        try { localStorage.setItem('nick', n); } catch {}
+      }
+      fetch('/api/score', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ nick: n, subject, score, total })
+      }).catch(() => {});
+    }
+
+    async function scores() {
+      v.innerHTML = '<div class="card"><p>جاري تحميل النتائج...</p></div>';
+      let n = '';
+      try { n = localStorage.getItem('nick') || ''; } catch {}
+      try {
+        const r = await fetch('/api/scores?nick=' + encodeURIComponent(n));
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const j = await r.json();
+        if (!j.enabled) {
+          v.innerHTML = '<div class="card"><h2>نتائجي</h2><p>حفظ النتائج غير متاح حاليًا.</p></div>';
+          return;
+        }
+        v.innerHTML =
+          `<div class="card"><h2>اسمك: ${esc(n || 'لم يُسجَّل بعد')}</h2>${n ? '<button type="button" id="rn">تغيير الاسم</button>' : ''}</div>` +
+          `<div class="card"><h2>آخر نتائجك</h2>${j.mine.length ? j.mine.map(x => `<div class="score-row"><span>${esc(SN(x.subject))}</span><strong>${x.score} من ${x.total}</strong></div>`).join('') : '<p><small>أكمل نموذج امتحان حتى نهايته لتُحفظ نتيجتك هنا.</small></p>'}</div>` +
+          `<div class="card"><h2>أعلى 10 طلاب</h2>${j.top.length ? j.top.map((x, i) => `<div class="score-row"><span>${i + 1}. ${esc(x.nick)}</span><strong>${x.score} من ${x.total}</strong></div>`).join('') : '<p><small>لا توجد نتائج مسجلة بعد.</small></p>'}</div>`;
+        const b = $('#rn');
+        if (b) b.onclick = () => { try { localStorage.removeItem('nick'); } catch {} scores(); };
+      } catch {
+        v.innerHTML = '<div class="card"><h2>نتائجي</h2><p>حدثت مشكلة في تحميل النتائج. حاول مرة أخرى لاحقًا.</p></div>';
+      }
+    }
+
+    function bot(S) {
+      v.innerHTML = `
+        <div class="card">
+          <h2>اسأل البوت — ${esc(S.name)}</h2>
+          <p><small>اكتب سؤالك وسيبحث البوت عن الإجابة في محتوى المادة.</small></p>
+          <div id="chat" class="chat" role="log" aria-live="polite"></div>
+          <form id="bot-form" class="bot-form" novalidate>
+            <label for="q" class="sr-only">اكتب سؤالك في مادة ${esc(S.name)}</label>
+            <input id="q" type="text" maxlength="500" placeholder="اكتب سؤالك في ${esc(S.name)}..." autocomplete="off">
+            <button type="submit" class="pri" id="go">اسأل</button>
+          </form>
+          <div id="bot-msg" role="alert"></div>
+        </div>`;
+      const chat = $('#chat'), qInput = $('#q'), goBtn = $('#go'), msgBox = $('#bot-msg');
+      const setMsg = (t, cls) => { msgBox.innerHTML = t ? `<div class="msg ${cls}">${esc(t)}</div>` : ''; };
+      const add = (t, isUser) => {
+        const div = document.createElement('div');
+        div.className = 'm' + (isUser ? ' user' : '');
+        div.dir = 'auto';
+        div.textContent = t;
+        chat.appendChild(div);
+        chat.scrollTop = chat.scrollHeight;
+      };
+      $('#bot-form').onsubmit = async e => {
+        e.preventDefault();
+        const q = qInput.value.trim();
+        if (!q) {
+          setMsg('يرجى كتابة سؤالك أولًا.', 'err');
+          qInput.focus();
+          return;
+        }
+        setMsg('');
+        add('السؤال: ' + q, true);
+        qInput.value = '';
+        goBtn.disabled = true;
+        goBtn.textContent = 'جاري البحث...';
+        try {
+          const r = await fetch('/api/ask', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ q, subject: sub })
+          });
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          const j = await r.json();
+          add('الإجابة:\n' + (j.answer || 'لم أجد إجابة مناسبة.'), false);
+        } catch {
+          add('حدثت مشكلة في الاتصال بالخادم. يرجى المحاولة مرة أخرى.', false);
+        } finally {
+          goBtn.disabled = false;
+          goBtn.textContent = 'اسأل';
+          qInput.focus();
+        }
+      };
+    }
+
+    function remind(S) {
+      v.innerHTML = `
+        <div class="card">
+          <h2>تنبيهات المذاكرة اليومية</h2>
+          <p><small>اختر وقت المذاكرة ليصلك تنبيه يومي عبر المتصفح. يعمل التنبيه ما دامت الصفحة مفتوحة أو مثبّتة في المتصفح.</small></p>
+          <form id="rem-form" class="rem-form" novalidate>
+            <div class="field">
+              <label for="t">الوقت</label>
+              <input type="time" id="t" required>
+            </div>
+            <div class="field">
+              <label for="m">المادة</label>
+              <select id="m">${C.subjects.map(s => `<option value="${esc(s.name)}" ${s.id === S.id ? 'selected' : ''}>${esc(s.name)}</option>`).join('')}</select>
+            </div>
+            <button type="submit" class="pri" id="a">إضافة</button>
+          </form>
+          <div id="rem-msg" role="status" aria-live="polite"></div>
+          <div id="l" style="margin-top:12px"></div>
+        </div>`;
+      const tInput = $('#t'), mSelect = $('#m'), addBtn = $('#a'), msgBox = $('#rem-msg'), listEl = $('#l');
+      const setMsg = (t, cls) => { msgBox.innerHTML = t ? `<div class="msg ${cls}">${esc(t)}</div>` : ''; };
+      const show = () => {
+        const items = readRem();
+        listEl.innerHTML = items.length
+          ? items.map((r, i) => `<div class="rem-item"><span><strong>${esc(r.t)}</strong> — ${esc(r.m)}</span><button type="button" data-d="${i}" aria-label="حذف تنبيه ${esc(r.m)} الساعة ${esc(r.t)}">حذف</button></div>`).join('')
+          : '<p><small>لا توجد تنبيهات مضافة بعد.</small></p>';
+      };
+      show();
+      $('#rem-form').onsubmit = async e => {
+        e.preventDefault();
+        const timeVal = tInput.value.trim();
+        if (!timeVal) {
+          setMsg('يرجى اختيار وقت المذاكرة أولًا.', 'err');
+          tInput.focus();
+          return;
+        }
+        addBtn.disabled = true;
+        addBtn.textContent = 'جاري الحفظ...';
+        let perm = 'unsupported';
+        try {
+          if ('Notification' in window) {
+            perm = Notification.permission === 'default' ? await Notification.requestPermission() : Notification.permission;
+          }
+        } catch {
+          perm = 'denied';
+        }
+        const items = readRem();
+        items.push({ t: timeVal, m: mSelect.value });
+        writeRem(items);
+        show();
+        tInput.value = '';
+        addBtn.disabled = false;
+        addBtn.textContent = 'إضافة';
+        if (perm === 'granted') {
+          setMsg('تمت إضافة التنبيه بنجاح.', 'ok');
+        } else if (perm === 'denied') {
+          setMsg('تم حفظ الوقت، لكن إشعارات المتصفح مرفوضة. فعّلها من إعدادات المتصفح لتصلك التنبيهات.', 'warn');
+        } else {
+          setMsg('تم حفظ الوقت، لكن متصفحك لا يدعم إشعارات النظام.', 'warn');
+        }
+      };
+      listEl.onclick = e => {
+        const btn = e.target.closest('button[data-d]');
+        if (!btn) return;
+        const items = readRem();
+        items.splice(+btn.dataset.d, 1);
+        writeRem(items);
+        show();
+        setMsg('تم حذف التنبيه.', 'ok');
+      };
+    }
+
+    let lastHm = '';
+    setInterval(() => {
+      if (!('Notification' in window) || Notification.permission !== 'granted') return;
+      const hm = new Date().toTimeString().slice(0, 5);
+      if (hm === lastHm) return;
+      lastHm = hm;
+      readRem().filter(r => r.t === hm).forEach(r => {
+        try { new Notification('وقت المذاكرة 📚', { body: 'حان وقت مذاكرة مادة ' + r.m }); } catch {}
+      });
+    }, 15000);
+
+    loadContent();
+  </script>
+</body>
+</html>

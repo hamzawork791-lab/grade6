@@ -41,7 +41,11 @@ async function getScores(nick){
   const n=cleanNick(nick);
   return {enabled:true,top,mine:n?rows.filter(x=>x.nick===n).slice(0,10):[]};
 }
-const send=(res,code,obj,type='application/json; charset=utf-8')=>{res.writeHead(code,{'Content-Type':type});res.end(type.startsWith('application/json')?JSON.stringify(obj):obj)};
+const send=(res,code,obj,type='application/json; charset=utf-8',isHead=false)=>{
+  res.writeHead(code,{'Content-Type':type,'X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin'});
+  if(isHead)return res.end();
+  res.end(type.startsWith('application/json')?JSON.stringify(obj):obj);
+};
 const body=req=>new Promise(r=>{let d='';req.on('data',c=>{d+=c;if(d.length>1e5)req.destroy()});req.on('end',()=>{try{r(JSON.parse(d||'{}'))}catch{r({})}})});
 async function ai(messages){
   const r=await fetch(BASE+'/chat/completions',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+KEY},body:JSON.stringify({model:MODEL,messages,temperature:0.3})});
@@ -56,7 +60,7 @@ function localAnswer(q,c,subject){
   for(const s of c.subjects){if(subject&&s.id!==subject)continue;
     for(const n of s.notes){const t=norm(n.title+' '+n.body);let sc=0;for(const w of words){if(t.includes(w))sc++;if(norm(n.title).includes(w))sc+=2}
       if(sc>score){score=sc;best={s:s.name,n}}}}
-  return best&&score>0?`من درس «${best.n.title}» (${best.s}${best.n.unit?' - '+best.n.unit:''}):\n${best.n.body}`:'مش لاقي إجابة في المحتوى الحالي. جرّب سؤال تاني أو اختار المادة.';
+  return best&&score>0?`من درس «${best.n.title}» (${best.s}${best.n.unit?' - '+best.n.unit:''}):\n${best.n.body}`:'لم أجد إجابة في المحتوى الحالي. جرّب صياغة سؤال آخر أو اختر المادة المناسبة.';
 }
 const ctxOf=(s,max=60000)=>{let o=s.name+':\n';for(const n of s.notes){const l=`[${n.unit||''}] ${n.title}: ${n.body}\n`;if(o.length+l.length>max)break;o+=l}return o};
 async function ask(q,subject){
@@ -64,8 +68,13 @@ async function ask(q,subject){
   if(!KEY)return {answer:localAnswer(q,c,subject),mode:'local'};
   const subs=c.subjects.filter(s=>!subject||s.id===subject);
   const ctx=subs.map(s=>ctxOf(s,subject?60000:8000)).join('\n\n');
-  const a=await ai([{role:'system',content:'أنت مدرس لطلاب الصف السادس الابتدائي في مصر. أجب بالعربية ببساطة وبإيجاز (وبالإنجليزية لو السؤال عن الإنجليزي)، واعتمد على المحتوى التالي أولاً. إذا لم تكن متأكداً قل ذلك ولا تخترع معلومات.\n\n'+ctx},{role:'user',content:q}]);
-  return {answer:a,mode:'ai'};
+  try{
+    const a=await ai([{role:'system',content:'أنت مدرس لطلاب الصف السادس الابتدائي في مصر. أجب بالعربية ببساطة وبإيجاز (وبالإنجليزية لو السؤال عن الإنجليزي)، واعتمد على المحتوى التالي أولاً. إذا لم تكن متأكداً قل ذلك ولا تخترع معلومات.\n\n'+ctx},{role:'user',content:q}]);
+    return {answer:a,mode:'ai'};
+  }catch(e){
+    console.error('ai ask failed, using local fallback:',e.message);
+    return {answer:localAnswer(q,c,subject),mode:'local-fallback'};
+  }
 }
 // auto-update: ask the AI for new draft questions per subject, based on one unit's notes (marked draft)
 async function generate(){
@@ -86,21 +95,44 @@ async function generate(){
   await save(c);return {added};
 }
 if(KEY&&process.env.AUTO_UPDATE!=='off')setInterval(()=>generate().then(r=>console.log('auto-update',r)),24*3600e3);
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png'};
+const PUBLIC_DIR=path.resolve(__dirname,'public');
+const NOT_FOUND_FILE=path.join(PUBLIC_DIR,'404.html');
+const mime={
+  '.html':'text/html; charset=utf-8',
+  '.js':'text/javascript; charset=utf-8',
+  '.css':'text/css; charset=utf-8',
+  '.json':'application/json; charset=utf-8',
+  '.svg':'image/svg+xml',
+  '.ico':'image/x-icon',
+  '.png':'image/png',
+  '.webp':'image/webp',
+  '.woff2':'font/woff2',
+  '.txt':'text/plain; charset=utf-8',
+  '.xml':'application/xml; charset=utf-8'
+};
+const send404=(res,pathname,isHead)=>{
+  if(pathname.startsWith('/api/'))return send(res,404,{error:'not found'},'application/json; charset=utf-8',isHead);
+  if(fs.existsSync(NOT_FOUND_FILE))return send(res,404,fs.readFileSync(NOT_FOUND_FILE),'text/html; charset=utf-8',isHead);
+  return send(res,404,'<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>الصفحة غير موجودة</title></head><body><h1>404 - الصفحة غير موجودة</h1><p><a href="/">العودة إلى الرئيسية</a></p></body></html>','text/html; charset=utf-8',isHead);
+};
 const handler=async(req,res)=>{
+  const isHead=req.method==='HEAD';
   try{
     const u=new URL(req.url,'http://x');
-    if(u.pathname==='/api/content')return send(res,200,load());
-    if(u.pathname==='/api/ask'&&req.method==='POST'){const b=await body(req);if(!b.q)return send(res,400,{error:'q'});return send(res,200,await ask(String(b.q).slice(0,500),b.subject))}
+    if(u.pathname==='/api/content')return send(res,200,load(),'application/json; charset=utf-8',isHead);
+    if(u.pathname==='/api/ask'&&req.method==='POST'){const b=await body(req),q=String(b.q||'').trim();if(!q)return send(res,400,{error:'q'});return send(res,200,await ask(q.slice(0,500),b.subject))}
     if(u.pathname==='/api/score'&&req.method==='POST')return send(res,200,await addScore(await body(req)));
-    if(u.pathname==='/api/scores')return send(res,200,await getScores(u.searchParams.get('nick')));
+    if(u.pathname==='/api/scores')return send(res,200,await getScores(u.searchParams.get('nick')),'application/json; charset=utf-8',isHead);
     if(u.pathname==='/api/admin/generate'&&req.method==='POST'){if(!ADMIN||req.headers['x-admin-token']!==ADMIN)return send(res,401,{error:'unauthorized'});return send(res,200,await generate())}
     if(u.pathname==='/api/admin/add'&&req.method==='POST'){if(!ADMIN||req.headers['x-admin-token']!==ADMIN)return send(res,401,{error:'unauthorized'});
       const b=await body(req),c=load(),s=c.subjects.find(x=>x.id===b.subject);if(!s)return send(res,400,{error:'subject'});
       if(b.note)s.notes.push(b.note);if(b.question)s.questions.push(b.question);await save(c);return send(res,200,{ok:true})}
-    let f=path.join(__dirname,'public',u.pathname==='/'?'index.html':u.pathname);
-    if(!f.startsWith(path.join(__dirname,'public'))||!fs.existsSync(f))return send(res,404,'not found','text/plain');
-    send(res,200,fs.readFileSync(f),mime[path.extname(f)]||'application/octet-stream');
-  }catch(e){console.error(e);send(res,500,{error:'server'})}
+    if(u.pathname.startsWith('/api/'))return send404(res,u.pathname,isHead);
+    let rel;
+    try{rel=decodeURIComponent(u.pathname==='/'?'/index.html':u.pathname)}catch{return send(res,400,'Bad Request','text/plain; charset=utf-8',isHead)}
+    const f=path.resolve(PUBLIC_DIR,'.'+rel);
+    if(!f.startsWith(PUBLIC_DIR+path.sep)||!fs.existsSync(f)||!fs.statSync(f).isFile())return send404(res,u.pathname,isHead);
+    send(res,200,fs.readFileSync(f),mime[path.extname(f).toLowerCase()]||'application/octet-stream',isHead);
+  }catch(e){console.error(e);send(res,500,{error:'server'},'application/json; charset=utf-8',isHead)}
 };
 sbInit().then(()=>http.createServer(handler).listen(PORT,()=>console.log('up on '+PORT)));
